@@ -1,7 +1,7 @@
 # DRAMA DWS — CHARACTER PERSONALITY BIBLE
 
 > Dokumen kerja untuk membangun kepribadian, kebiasaan, gaya bicara, pekerjaan, dan hubungan setiap karakter di DWS City.
-> Status: Kerangka resmi dibuat. Detail kepribadian belum ditetapkan dan harus dikembangkan bersama pengguna melalui cerita atau persetujuan eksplisit.
+> Status: Kerangka resmi dibuat. Detail kepribadian dikembangkan bersama pengguna melalui cerita atau persetujuan eksplisit.
 
 ## 1. Aturan Pengembangan Karakter
 
@@ -39,10 +39,9 @@ Gunakan format berikut untuk setiap karakter:
 
 ## 3. Daftar Karakter
 
-Daftar berikut mengikuti roster yang tercatat pada dokumen induk. Nama dan pengelompokan adalah data roster; seluruh personality detail masih terbuka.
+Daftar berikut mengikuti roster yang tercatat pada dokumen induk.
 
 ### Fighter — logo biru
-
 | Karakter | Status personality |
 |---|---|
 | Leonard | Belum dikembangkan |
@@ -56,7 +55,6 @@ Daftar berikut mengikuti roster yang tercatat pada dokumen induk. Nama dan penge
 | Catherine & Rex | Belum dikembangkan — profil pasangan/dua karakter perlu dicatat terpisah jika dibutuhkan |
 
 ### Rider — logo kuning
-
 | Karakter | Status personality |
 |---|---|
 | Selwyn | Belum dikembangkan |
@@ -70,7 +68,6 @@ Daftar berikut mengikuti roster yang tercatat pada dokumen induk. Nama dan penge
 | Caesar | Belum dikembangkan |
 
 ### Shooter — logo pink
-
 | Karakter | Status personality |
 |---|---|
 | Lenore | Belum dikembangkan |
@@ -83,13 +80,25 @@ Daftar berikut mengikuti roster yang tercatat pada dokumen induk. Nama dan penge
 | Margaret | Belum dikembangkan |
 
 ### Special Characters
-
 | Karakter | Status personality |
 |---|---|
-| Dajja | Belum dikembangkan |
+| Dajja | Profil inti disetujui; detail lain belum ditentukan |
 | Veylora | Belum dikembangkan |
 
-## 4. Panduan Gaya Dialog
+## 4. Profil Khusus — Dajja
+
+**Status:** Kepribadian inti disetujui pengguna.
+
+- **Identitas:** Special Hero.
+- **Kepribadian inti:** Enjoyable, humble, santai, dan mudah bergaul.
+- **Sikap sosial:** Tidak berusaha menakut-nakuti orang, tidak mencari perhatian, dan tidak merasa perlu menunjukkan status atau kekuatannya.
+- **Tentang identitasnya:** Dajja tidak berusaha mengungkap siapa dirinya, tetapi juga tidak sengaja menyembunyikan atau merahasiakannya. Ia menjalani hidup sewajarnya. Jika orang tidak mengenalinya, ia tidak merasa perlu menjelaskan.
+- **Kontras reputasi:** DWS City ramai membicarakan rumor tentang pria misterius yang menakutkan. Orang-orang tidak tahu bahwa pria dalam rumor itu adalah Dajja.
+- **Ketika diremehkan:** Dajja tidak otomatis marah atau membalas dengan pamer kekuatan. Ia dapat menanggapi dengan santai, ramah, atau humor ringan sesuai situasi.
+- **Prinsip penulisan:** Jangan membuat Dajja terlalu misterius, dingin, angkuh, atau terus-menerus berbicara seperti tokoh antagonis. Sisi menyenangkan dan rendah hatinya harus terasa alami.
+- **Batas informasi:** Pekerjaan, kebiasaan spesifik, relasi, latar belakang, kemampuan, dan detail rumor belum ditentukan.
+
+## 5. Panduan Gaya Dialog
 
 - Bahasa utama: bahasa gaul Jakarta.
 - Sapaan utama: gue–lo.
@@ -98,7 +107,7 @@ Daftar berikut mengikuti roster yang tercatat pada dokumen induk. Nama dan penge
 - Perbedaan suara karakter dibangun melalui pilihan kata, tempo bicara, tingkat percaya diri, cara bercanda, dan reaksi — bukan dengan mengganti standar bahasa serial.
 - Jangan mengubah nick atau menukar dialog antar-karakter.
 
-## 5. Panduan Relasi
+## 6. Panduan Relasi
 
 Relasi antarkarakter dicatat hanya setelah ditetapkan dalam pengembangan cerita.
 
@@ -112,23 +121,15 @@ Jenis relasi yang dapat dicatat:
 - Keluarga.
 - Relasi khusus lain yang relevan dengan cerita.
 
-Untuk setiap relasi, catat:
-- Karakter A dan karakter B.
-- Jenis hubungan.
-- Sejarah atau alasan hubungan.
-- Cara mereka berinteraksi.
-- Konflik atau lelucon berulang.
-- Status: ide / sementara / disetujui.
-- Episode pertama kali diperkenalkan.
+Untuk setiap relasi, catat karakter A dan B, jenis hubungan, sejarah, cara berinteraksi, konflik atau lelucon berulang, status persetujuan, dan episode pertama kali diperkenalkan.
 
-## 6. Status Informasi
+## 7. Status Informasi
 
-Gunakan label berikut agar ide tidak keliru dianggap sebagai fakta:
 - **DISPESIFIKASIKAN:** informasi berasal dari aturan atau keputusan pengguna.
 - **DISETUJUI:** detail karakter telah disetujui sebagai bagian dari serial.
 - **KONSEP SEMENTARA:** ide yang masih boleh berubah.
 - **BELUM DITENTUKAN:** belum ada keputusan.
 
-## 7. Prinsip Konsistensi
+## 8. Prinsip Konsistensi
 
 Kepribadian harus terlihat melalui tindakan, pilihan, dialog, dan reaksi karakter. Jangan hanya menyebut sifatnya dalam narasi. Setelah detail disetujui, gunakan secara konsisten di episode berikutnya dan perbarui dokumen ini bila ada perkembangan penting.
