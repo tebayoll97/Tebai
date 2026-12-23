@@ -23,11 +23,12 @@ Season pertama memperkenalkan kehidupan modern para karakter DWS di DWS City. Pe
 ### EP001 — Hari Pertama di DWS City
 - **Tema:** Perkenalan dunia modern DWS City dan rumor tentang Dajja.
 - **Premis:** Beberapa karakter dari fraksi berbeda menjalani hari biasa di DWS City. Dalam obrolan santai, mereka membahas rumor luas tentang seorang pria yang terkenal menakutkan. Semua orang tahu cerita tentangnya, tetapi tidak ada yang mengenali atau mengetahui identitas aslinya. Dajja kemudian hadir dalam situasi biasa dan diremehkan oleh orang-orang yang belum mengenalnya. Penonton perlahan diberi petunjuk bahwa pria dalam rumor itu sebenarnya Dajja.
-- **Karakter:** Beberapa karakter pilihan dari Fighter, Rider, dan Shooter; susunan final belum ditentukan. Dajja hadir di bagian akhir.
+- **Karakter terkunci:** Leonard (Fighter), Quinn (Rider), Rosa (Shooter), dan Dajja (Special Hero).
+- **Fungsi pemeran:** Leonard, Quinn, dan Rosa menjadi kelompok karakter yang memperkenalkan kehidupan DWS City serta membicarakan rumor. Dajja hadir dalam situasi sehari-hari dan menjadi pusat kejutan bagi penonton. Detail kepribadian dan hubungan antar karakter selain karakterisasi Dajja yang sudah disetujui belum ditetapkan.
 - **Lokasi potensial:** DWS Cafe, area kota, atau lokasi publik lain yang cocok untuk obrolan rumor.
 - **Konflik:** Kontras antara reputasi menakutkan pria dalam rumor dan sikap santai Dajja yang tidak sesuai dugaan orang-orang.
 - **Ending:** Reveal dramatis kepada penonton bahwa Dajja adalah sosok di balik rumor. Karakter lain belum menyadarinya. Akhiri dengan cliffhanger.
-- **Status:** Arah cerita dan karakterisasi inti Dajja disetujui pengguna; pemeran dan naskah belum final.
+- **Status:** Pemeran EP001 terkunci; arah cerita dan karakterisasi inti Dajja disetujui. Sinopsis rinci, dialog, pembagian scene, dan prompt produksi belum final.
 
 ### EP002 — Tetangga Paling Berisik
 - **Tema:** Kehidupan bertetangga.
@@ -158,7 +159,7 @@ Gunakan status:
 
 | Episode | Judul | Status |
 |---|---|---|
-| EP001 | Hari Pertama di DWS City | OUTLINE — rumor Dajja dan karakterisasi inti ditetapkan |
+| EP001 | Hari Pertama di DWS City | OUTLINE — pemeran terkunci: Leonard, Quinn, Rosa, Dajja |
 | EP002 | Tetangga Paling Berisik | IDE |
 | EP003 | Siapa yang Bayar Tagihan? | IDE |
 | EP004 | Grup WhatsApp Aliansi | IDE |
