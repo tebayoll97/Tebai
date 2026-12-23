@@ -44,7 +44,7 @@ Daftar berikut mengikuti roster yang tercatat pada dokumen induk.
 ### Fighter — logo biru
 | Karakter | Status personality |
 |---|---|
-| Leonard | Belum dikembangkan |
+| Leonard | Kepribadian inti disetujui; detail lain belum ditentukan |
 | Angela | Belum dikembangkan |
 | Ella | Belum dikembangkan |
 | Noah | Belum dikembangkan |
@@ -71,7 +71,7 @@ Daftar berikut mengikuti roster yang tercatat pada dokumen induk.
 | Karakter | Status personality |
 |---|---|
 | Lenore | Belum dikembangkan |
-| Rosa | Belum dikembangkan |
+| Rosa | Peran sebagai pendukung Leonard dalam EP001 disetujui; detail lain belum ditentukan |
 | Evans | Belum dikembangkan |
 | Sebastian | Belum dikembangkan |
 | Shadow | Belum dikembangkan |
@@ -133,3 +133,33 @@ Untuk setiap relasi, catat karakter A dan B, jenis hubungan, sejarah, cara berin
 ## 8. Prinsip Konsistensi
 
 Kepribadian harus terlihat melalui tindakan, pilihan, dialog, dan reaksi karakter. Jangan hanya menyebut sifatnya dalam narasi. Setelah detail disetujui, gunakan secara konsisten di episode berikutnya dan perbarui dokumen ini bila ada perkembangan penting.
+
+
+## 4A. Profil Karakter — Leonard
+
+**Status:** Kepribadian inti disetujui pengguna; profil lengkap masih dikembangkan.
+
+- **Kepribadian inti:** Arogan dan merasa dirinya lebih tinggi daripada orang lain.
+- **Sikap sosial:** Cenderung menilai orang dan menempatkan orang lain berdasarkan standar atau tingkat yang ia anggap lebih rendah/tinggi. Tidak segan merendahkan orang yang dianggap tidak selevel dengannya.
+- **Cara merendahkan:** Dapat terlihat melalui tatapan dari atas ke bawah, senyum sinis, bahasa tubuh penuh superioritas, serta ucapan yang meremehkan. Tidak harus berteriak; sikap merendahkan yang tenang dan menusuk justru sesuai.
+- **Penerapan di EP001:** Leonard memandang Dajja sebagai anak baru yang tidak selevel dengannya, lalu sengaja merendahkan Dajja di depan kelompok. Sikap ini dimaksudkan untuk memancing emosi penonton dan membangun simpati kepada Dajja.
+- **Batas informasi:** Pekerjaan, latar belakang, alasan kesombongan, kebiasaan lain, dan relasi di luar dinamika EP001 belum ditentukan.
+
+## 4B. Catatan Karakter — Rosa
+
+**Status:** Peran pendukung dalam dinamika EP001 disetujui pengguna; kepribadian lengkap masih dikembangkan.
+
+- **Peran di EP001:** Pendukung Leonard ketika Leonard merendahkan Dajja.
+- **Sikap dalam konflik:** Rosa bukan hanya tertawa atau menjadi penonton. Ia ikut membenarkan ucapan Leonard dan memperkuat sikap merendahkan Dajja melalui komentar atau respons yang menyudutkan.
+- **Dinamika:** Leonard menjadi pihak yang memulai dan memimpin sikap arogan; Rosa menjadi sekutu yang mengamini serta memperkuatnya.
+- **Efek cerita:** Dukungan Rosa membuat Dajja terasa semakin dipojokkan dan membuat penonton semakin kesal terhadap perlakuan mereka.
+- **Batas informasi:** Alasan Rosa mendukung Leonard, tingkat kedekatan mereka, serta sifat dan relasi lain belum ditentukan.
+
+## 4C. Catatan Dinamika EP001 — Leonard, Rosa, Quinn, dan Dajja
+
+- **Leonard:** Merasa lebih tinggi dari orang lain dan secara aktif merendahkan Dajja yang dianggap anak baru/tidak selevel.
+- **Rosa:** Mendukung Leonard secara aktif; ikut membenarkan dan memperkuat penghinaan terhadap Dajja.
+- **Quinn:** Tetap relatif netral dan berusaha menjaga suasana. Tidak ikut menyerang Dajja dan tidak menjadi pembela Leonard.
+- **Dajja:** Tetap ekstrovert, playful, ramah, dan santai. Tidak terpancing untuk marah atau memamerkan kekuatan.
+- **Tujuan emosional adegan:** Penonton dibuat kesal terhadap Leonard dan Rosa, bersimpati kepada Dajja, dan penasaran mengapa Dajja begitu tenang menghadapi perlakuan tersebut.
+- **Catatan kontinuitas:** Dinamika ini telah disetujui untuk EP001. Jangan menganggap seluruh sifat atau hubungan karakter di luar adegan ini sudah ditetapkan.
