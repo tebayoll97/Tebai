@@ -21,13 +21,13 @@ Season pertama memperkenalkan kehidupan modern para karakter DWS di DWS City. Pe
 ## 3. Daftar Episode — Rancangan Awal
 
 ### EP001 — Hari Pertama di DWS City
-- **Tema:** Perkenalan dunia modern DWS City dan misteri sosok Dajja.
-- **Premis:** Beberapa karakter dari fraksi berbeda menjalani hari biasa di DWS City. Mereka bercakap dan berinteraksi dalam situasi ringan. Di tengah kehidupan kota, rumor tentang seorang pria menakutkan yang dikenal luas menjadi bahan pembicaraan. Semua orang pernah mendengar rumor itu, tetapi tidak ada yang benar-benar tahu siapa pria tersebut atau seperti apa identitas aslinya. Menjelang akhir, seorang pria bernama Dajja muncul dalam keadaan yang membuat orang-orang meremehkannya. Penonton kemudian diberi petunjuk kuat bahwa Dajja sebenarnya adalah pria yang selama ini menjadi bahan rumor.
-- **Karakter:** Beberapa karakter pilihan dari Fighter, Rider, dan Shooter; susunan final belum ditentukan. Dajja hadir pada bagian akhir.
+- **Tema:** Perkenalan dunia modern DWS City dan rumor tentang Dajja.
+- **Premis:** Beberapa karakter dari fraksi berbeda menjalani hari biasa di DWS City. Dalam obrolan santai, mereka membahas rumor luas tentang seorang pria yang terkenal menakutkan. Semua orang tahu cerita tentangnya, tetapi tidak ada yang mengenali atau mengetahui identitas aslinya. Dajja kemudian hadir dalam situasi biasa dan diremehkan oleh orang-orang yang belum mengenalnya. Penonton perlahan diberi petunjuk bahwa pria dalam rumor itu sebenarnya Dajja.
+- **Karakter:** Beberapa karakter pilihan dari Fighter, Rider, dan Shooter; susunan final belum ditentukan. Dajja hadir di bagian akhir.
 - **Lokasi potensial:** DWS Cafe, area kota, atau lokasi publik lain yang cocok untuk obrolan rumor.
-- **Konflik:** Kontras antara rumor besar tentang pria misterius dan cara orang-orang memandang rendah Dajja ketika mereka belum mengetahui identitasnya.
+- **Konflik:** Kontras antara reputasi menakutkan pria dalam rumor dan sikap santai Dajja yang tidak sesuai dugaan orang-orang.
 - **Ending:** Reveal dramatis kepada penonton bahwa Dajja adalah sosok di balik rumor. Karakter lain belum menyadarinya. Akhiri dengan cliffhanger.
-- **Status:** Arah cerita dan twist Dajja disetujui pengguna; pemeran dan naskah belum final.
+- **Status:** Arah cerita dan karakterisasi inti Dajja disetujui pengguna; pemeran dan naskah belum final.
 
 ### EP002 — Tetangga Paling Berisik
 - **Tema:** Kehidupan bertetangga.
@@ -138,7 +138,10 @@ Gunakan episode-template.md untuk struktur rinci.
 - Hindari mengulang jenis konflik dan punchline yang sama terus-menerus.
 - Catat perubahan penting pada personality bible dan world building.
 - Rumor tentang pria misterius merupakan pengetahuan umum di DWS City. Banyak orang tahu ceritanya, tetapi tidak mengenali identitas pria itu.
-- Dajja adalah pria di balik rumor tersebut. Pada awal cerita, orang-orang dapat meremehkan atau memandang rendah Dajja karena mereka tidak menyangka dialah sosok yang mereka takuti dari rumor.
+- Dajja adalah pria di balik rumor tersebut. Orang-orang dapat meremehkan atau memandang rendah Dajja karena tidak menyangka dialah sosok yang mereka bicarakan.
+- Dajja bersifat enjoyable, humble, santai, dan mudah bergaul. Ia tidak berusaha menakut-nakuti orang atau menunjukkan siapa dirinya.
+- Dajja juga tidak sengaja merahasiakan identitasnya. Ia tidak merasa perlu mengumumkan atau membuktikan apa pun; ia menjalani hidup sewajarnya. Jika orang tidak mengenalinya, ia membiarkan keadaan berjalan alami.
+- Ketika diremehkan, Dajja tidak otomatis marah atau membalas dengan pamer kekuatan. Responsnya tetap santai, ramah, atau humoris sesuai situasi.
 - Penonton boleh mengetahui hubungan Dajja dengan rumor lebih dahulu daripada karakter lain. Jangan membuat karakter lain langsung mengenali atau mengungkap identitasnya sebelum momen cerita yang direncanakan.
 - Bangun pengungkapan secara bertahap; jangan menjelaskan seluruh latar belakang dan kemampuan Dajja sekaligus.
 
@@ -155,7 +158,7 @@ Gunakan status:
 
 | Episode | Judul | Status |
 |---|---|---|
-| EP001 | Hari Pertama di DWS City | OUTLINE — rumor Dajja dan twist identitas ditetapkan |
+| EP001 | Hari Pertama di DWS City | OUTLINE — rumor Dajja dan karakterisasi inti ditetapkan |
 | EP002 | Tetangga Paling Berisik | IDE |
 | EP003 | Siapa yang Bayar Tagihan? | IDE |
 | EP004 | Grup WhatsApp Aliansi | IDE |
@@ -168,4 +171,4 @@ Gunakan status:
 
 ## 7. Prinsip Season 1
 
-Season 1 memperkenalkan DWS City melalui kejadian sehari-hari yang lucu, dekat dengan kehidupan penonton, dan digerakkan oleh karakter. Di balik kehidupan biasa itu, rumor tentang Dajja menjadi benang misteri yang berkembang perlahan. Penonton mengenal Dajja melalui kontras antara reputasi menakutkan yang beredar dan cara orang-orang memperlakukannya saat belum mengetahui siapa dirinya.
+Season 1 memperkenalkan DWS City melalui kejadian sehari-hari yang lucu, dekat dengan kehidupan penonton, dan digerakkan oleh karakter. Di balik kehidupan biasa itu, rumor tentang Dajja menjadi benang misteri yang berkembang perlahan. Dajja sendiri tetap tampil sebagai pria yang santai dan menyenangkan, bukan sosok yang sengaja membangun aura misterius. Kontras antara rumor dan kepribadian aslinya menjadi sumber humor, kejutan, dan drama.
