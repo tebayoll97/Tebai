@@ -142,6 +142,36 @@ Contoh mood yang dapat dipilih sesuai kebutuhan cerita:
 
 Tentukan mood dominan untuk setiap klip dan, bila perlu, perubahan mood selama klip. Mood harus sesuai dengan karakter dan cerita. Untuk Dajja, jangan membuat mood misterius pada akting pribadinya jika yang dimaksud hanya misteri bagi penonton.
 
+
+## 5C. Konsistensi Kepribadian dan Gaya Bicara Karakter
+
+Setiap prompt klip wajib memuat arahan karakter untuk semua tokoh yang tampil. Jangan hanya mengandalkan gambar referensi atau nama karakter; identitas visual dan karakterisasi harus sama-sama dijaga. Tuliskan sifat inti, energi sosial, ekspresi, bahasa tubuh, serta gaya bicara setiap tokoh. Arahan harus mengikuti personality bible dan keputusan yang sudah disetujui; jangan menciptakan sifat baru.
+
+### Arahan khusus Dajja
+- Dajja adalah ekstrovert, playful, enjoyable, humble, dan mudah bergaul.
+- Energinya hidup, ekspresif, spontan, dan antusias secara natural. Ia mudah mencairkan suasana dan nyaman berinteraksi.
+- Sisi kalemnya tetap ada, tetapi biasanya hampir tertutupi oleh sifat ekstrovert dan playful. Kalem bukan berarti pendiam, pasif, datar, dingin, atau selalu berbicara pelan.
+- Gaya bicaranya jelas, luwes, cukup bertenaga, ekspresif, dan punya ritme percakapan natural. Jangan membuat suaranya terlalu pelan, lembek, lesu, atau seperti berbisik.
+- Ia boleh bercanda dan bereaksi spontan tanpa terkesan sombong atau mencari perhatian. Keramahan dan energi playful tidak menghapus kerendahan hatinya.
+- Jangan membuat Dajja selalu tenang dengan ekspresi datar. Dalam adegan yang membutuhkan ketenangan, ia boleh menurunkan energi secara wajar, tetapi suaranya tetap jelas dan tidak dibuat lemah.
+
+## 5D. Intonasi dan Delivery Setiap Dialog
+
+Setiap baris dialog wajib memiliki arahan delivery tersendiri, bukan hanya satu arahan emosi umum untuk seluruh klip. Untuk setiap kalimat cantumkan: emosi/intensi (santai, marah tertahan, kesal, antusias, menggoda, ragu, meremehkan, tulus), intonasi (naik/turun, tegas, ringan, sinis), tempo, volume/energi suara, serta penekanan kata atau jeda penting. Contoh: **Dajja:** "Serius? Lo yakin?" — *playful dan penasaran; tempo lincah, intonasi naik di kata "serius", volume normal dengan energi cerah, bukan berbisik.*
+
+Arahan harus sesuai konteks dan kepribadian. Marah tidak otomatis berarti berteriak; santai tidak berarti lesu; kalem tidak berarti lembek. Jangan mengubah teks dialog yang sudah disetujui saat menambahkan arahan delivery.
+
+## 5E. Musik, Backsound, Ambience, dan Efek Suara
+
+Setiap prompt wajib merencanakan audio pendukung secara spesifik:
+- **BGM/backsound:** genre, mood, intensitas, serta kapan musik masuk, berubah, turun, atau berhenti.
+- **Ambience:** suara lingkungan yang sesuai lokasi, misalnya percakapan samar cafe, mesin kopi, lalu lintas kota, AC kantor, atau suasana apartemen.
+- **SFX:** efek suara yang mendukung aksi/komedi/transisi, misalnya pintu, kursi ditarik, cangkir diletakkan, notifikasi ponsel, whoosh, impact ringan, atau sting misteri.
+- **Mixing:** dialog harus selalu paling jelas; BGM dan SFX berada di bawah dialog dan tidak menutupinya.
+- **Kontinuitas:** jaga ambience dan karakter musik tetap konsisten pada klip yang tersambung, kecuali transisi memang disengaja.
+
+Gunakan musik dan efek secukupnya. Hindari SFX berlebihan, musik dramatis yang tidak sesuai, lagu berlirik, atau dialog latar yang tidak diminta. Jika tidak menginginkan musik pada bagian tertentu, tulis eksplisit "no music".
+
 ## 6. Format Prompt Wajib
 
 Setiap scene harus diberikan sebagai prompt mandiri yang siap disalin.
@@ -175,7 +205,9 @@ Gunakan urutan berikut:
 ### E. DIALOG DAN SUARA
 - Tulis dialog persis sesuai naskah.
 - Cantumkan nick pembicara sebelum setiap kalimat.
-- Jelaskan emosi, tempo, volume, dan karakter suara.
+- Jelaskan emosi/intensi, intonasi, tempo, volume, energi, dan penekanan kata untuk SETIAP baris dialog.
+- Sertakan arahan personality, ekspresi, bahasa tubuh, dan gaya bicara setiap karakter yang tampil.
+- Rencanakan BGM, ambience, dan SFX secara spesifik untuk setiap klip; dialog harus tetap paling jelas.
 - Karakter yang tidak sedang berbicara tidak boleh mengambil alih dialog.
 - Jangan menambahkan narator, improvisasi, atau kalimat tambahan.
 - Gunakan bahasa gaul Jakarta gue–lo yang natural.
@@ -184,8 +216,10 @@ Gunakan urutan berikut:
 - Ukuran shot dan sudut kamera.
 - Gerakan kamera bila diperlukan.
 - Pencahayaan dan fokus.
-- Ambience dan efek suara.
-- Musik hanya jika memang direncanakan.
+- BGM/backsound: mood, genre, intensitas, serta timing masuk/keluar.
+- Ambience lokasi yang spesifik.
+- SFX yang mendukung aksi, reaksi, komedi, atau transisi.
+- Pastikan dialog tetap dominan dan jelas; jangan menutupi percakapan.
 
 ### G. BATASAN
 - Tidak ada subtitle atau teks layar kecuali diminta.
@@ -269,6 +303,9 @@ Periksa setiap klip:
 - [ ] Ekspresi dan bahasa tubuh sesuai.
 - [ ] Dialog diucapkan oleh karakter yang benar.
 - [ ] Tidak ada dialog tambahan atau kata yang hilang.
+- [ ] Intonasi, emosi, tempo, volume, dan gaya bicara tiap dialog sesuai arahan.
+- [ ] Kepribadian dan energi karakter konsisten dengan personality bible.
+- [ ] BGM, ambience, dan SFX sesuai mood serta tidak menutupi dialog.
 - [ ] Suara dan sinkronisasi cukup baik.
 - [ ] Kamera dan pencahayaan sesuai.
 - [ ] Tidak ada teks, subtitle, logo, atau watermark yang tidak diminta.
