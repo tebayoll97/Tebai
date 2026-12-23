@@ -320,3 +320,33 @@ Gunakan status:
 ## 7. Prinsip Season 1
 
 Season 1 memperkenalkan DWS City melalui kejadian sehari-hari yang lucu, dekat dengan kehidupan penonton, dan digerakkan oleh karakter. Di balik kehidupan biasa itu, rumor tentang Dajja menjadi benang misteri yang berkembang perlahan. Dajja sendiri tetap tampil sebagai pria yang santai dan menyenangkan, bukan sosok yang sengaja membangun aura misterius. Kontras antara rumor dan kepribadian aslinya menjadi sumber humor, kejutan, dan drama.
+
+
+## 10. Pembaruan Pengembangan Karakter EP001 — Leonard dan Rosa
+
+**Status:** Dinamika karakter disetujui pengguna; detail kepribadian lengkap di luar adegan ini belum ditetapkan.
+
+### Leonard
+Leonard memiliki sifat arogan dan merasa dirinya lebih tinggi dari orang lain. Ia cenderung merendahkan orang yang dianggap tidak selevel dengannya. Dalam EP001, ia sengaja memperlakukan Dajja sebagai anak baru yang tidak pantas dianggap setara. Sikap superioritasnya harus terbaca melalui tatapan, senyum sinis, gestur, dan pilihan kata yang menusuk—bukan harus melalui teriakan atau ancaman.
+
+### Rosa
+Rosa menjadi pendukung Leonard dalam memperlakukan Dajja. Ia bukan sekadar tertawa atau diam; ia ikut membenarkan ucapan Leonard dan menambahkan respons yang memperkuat penghinaan terhadap Dajja.
+
+### Quinn dan Dajja
+Quinn tetap menjadi pihak yang relatif netral dan mencoba menjaga suasana, tanpa ikut merendahkan Dajja. Dajja tetap ekstrovert, playful, ramah, dan santai; ia tidak terpancing marah atau memamerkan kekuatan.
+
+### Tujuan emosional
+Adegan harus membuat penonton merasa kesal terhadap Leonard dan Rosa, bersimpati kepada Dajja, serta ingin melihat bagaimana dinamika ini berkembang. Jangan buru-buru memberi Dajja kemenangan atau membongkar identitasnya. Biarkan ketenangan Dajja menjadi kontras dengan kesombongan Leonard dan dukungan Rosa.
+
+## 11. EP001 — Arah Pengembangan Clip 7 (Belum Final)
+
+**Judul kerja:** Salah Orang, Kali?  
+**Status:** Arah adegan diterima pengguna; dialog dan prompt produksi final belum disetujui.
+
+- Clip 7 harus mempertahankan kesinambungan posisi duduk dan suasana DWS Cafe dari Clip 6.
+- Dajja menanggapi situasi dengan humor ringan dan tetap ramah.
+- Obrolan kembali mengarah pada rumor pria misterius.
+- Leonard tetap membawa sikap superior dan merendahkan Dajja; Rosa mendukung Leonard secara aktif. Quinn relatif netral.
+- Ide dialog penghinaan yang sedang dipertimbangkan: Leonard menyebut Dajja sebagai anak baru dan menyuruhnya tahu diri. Kalimat final masih perlu disepakati.
+- **Batas durasi:** Untuk klip 10 detik, jumlah kata, tempo, jeda, dan blocking harus dirancang agar seluruh dialog selesai sebelum klip berakhir. Targetkan dialog selesai sekitar detik 8–8,5 sehingga masih ada ruang untuk reaksi/ending. Jangan memaksakan dialog terlalu banyak atau mempercepat suara secara tidak alami.
+- Jangan menganggap usulan dialog atau prompt Clip 7 sebelumnya sudah final. Tunggu persetujuan pengguna sebelum mengunci naskah.
