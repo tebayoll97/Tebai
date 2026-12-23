@@ -148,84 +148,87 @@ Gunakan episode-template.md untuk struktur rinci.
 - Bangun pengungkapan secara bertahap; jangan menjelaskan seluruh latar belakang dan kemampuan Dajja sekaligus.
 
 
-## 8. EP001 — Naskah Draft 02
+## 8. EP001 — Naskah Draft 03
 
 **Judul:** Hari Pertama di DWS City  
-**Status:** SCRIPT REVIEW — belum disetujui untuk produksi  
-**Target durasi:** sekitar 55–60 detik  
+**Status:** SCRIPT REVIEW — menunggu persetujuan pengguna  
+**Target durasi edit:** sekitar 45–55 detik  
 **Pemeran:** Leonard (Fighter), Quinn (Rider), Rosa (Shooter), Dajja (Special Hero)  
 **Lokasi utama:** DWS Cafe, DWS City  
-**Kontinuitas:** Hanya Dajja yang pendatang baru di DWS City. Leonard, Quinn, dan Rosa sudah saling mengenal sebelum cerita dimulai. Dajja belum mengenal siapa pun di kota itu.
+**Kontinuitas:** Leonard, Quinn, dan Rosa sudah saling mengenal. Hanya Dajja yang pendatang baru di DWS City dan belum mengenal siapa pun di sana.
 
-### Premis versi revisi
-Leonard, Quinn, dan Rosa sedang berkumpul di DWS Cafe sebagai orang-orang yang sudah saling mengenal. Obrolan mereka beralih ke cerita viral tentang seorang pria misterius yang ditakuti banyak orang. Dajja, pendatang baru di DWS City, masuk ke cafe dan meminta izin untuk duduk. Ia lalu berkenalan dengan mereka. Mereka tidak tahu bahwa orang yang sedang mereka bicarakan adalah Dajja sendiri.
+### Premis
+Leonard, Quinn, dan Rosa sedang menghabiskan waktu di DWS Cafe. Obrolan santai mereka beralih ke rumor tentang seorang pria misterius yang ditakuti banyak orang, tetapi identitasnya tidak diketahui. Dajja, pendatang baru di kota, meminta izin duduk di meja mereka dan berkenalan. Ketiganya tidak menyadari bahwa orang yang mereka bicarakan sedang duduk bersama mereka.
 
-### Naskah dan pembagian klip
+### Naskah per klip
 
-#### KLIP 1 — First Look DWS City (0–7 detik)
-**Visual:** Establishing shot vertikal DWS City pada pagi/siang hari. Lalu cut ke eksterior DWS Cafe yang ramai tetapi nyaman.  
-**Audio:** Suasana kota, kendaraan dari kejauhan, ambience cafe lembut. Tanpa narator dan tanpa dialog.  
-**Fungsi:** Memperkenalkan kota dan lokasi utama.
+#### KLIP 1 — DWS City (0–6 detik)
+**Visual:** Establishing shot DWS City pada siang hari. Kamera bergerak singkat ke arah DWS Cafe dan memperlihatkan suasana kota yang hidup.  
+**Audio:** Ambience kota dan cafe, musik pembuka ringan.  
+**Dialog:** Tidak ada.  
+**Catatan:** Tidak perlu tulisan lokasi atau narator.
 
-#### KLIP 2 — Sama-sama Pendatang (7–20 detik)
-**Visual:** Di dalam DWS Cafe. Leonard, Quinn, dan Rosa sudah duduk bersama dan terlihat akrab sewajarnya sebagai orang yang saling mengenal. Mereka sedang menikmati waktu santai.
-
-**Dialog:**
-- **Quinn:** "Gue masih heran, tiap hari ada aja cerita aneh di kota ini."
-- **Leonard:** "Namanya juga DWS City. Nggak pernah kehabisan bahan obrolan."
-- **Rosa:** "Eh, ngomong-ngomong, kalian udah lihat cerita yang lagi ramai itu belum?"
-
-**Akting:** Canggung ringan di awal, lalu mulai nyaman. Jangan terlalu akrab atau berlebihan.
-
-#### KLIP 3 — Rumor Kota (20–35 detik)
-**Visual:** Mereka melanjutkan obrolan. Rosa menunjukkan unggahan rumor di ponselnya. Jangan tampilkan teks yang harus dibaca penonton; fokus pada reaksi dan percakapan.
+#### KLIP 2 — Obrolan di Cafe (6–16 detik)
+**Visual:** Leonard, Quinn, dan Rosa duduk satu meja. Bahasa tubuh menunjukkan mereka sudah saling mengenal dan nyaman satu sama lain.
 
 **Dialog:**
-- **Leonard:** "Yang soal pria misterius itu?"
-- **Rosa:** "Iya. Katanya banyak orang takut sama dia, tapi nggak ada yang tahu siapa orangnya."
-- **Quinn:** "Gue juga dengar. Tapi belum tentu semuanya benar. Bisa aja ceritanya dibesar-besarin." 
+- **Quinn:** "Gue makin lama makin penasaran sama kota ini."
+- **Leonard:** "Kenapa? Belum nemu tempat nongkrong yang cocok?"
+- **Rosa:** "Bukan itu. Eh, kalian udah dengar rumor yang lagi ramai?"
 
-**Akting:** Penasaran, bukan ketakutan berlebihan. Mereka membicarakan rumor yang mereka lihat/ dengar, bukan pengalaman pribadi bertemu pria itu.
+**Akting:** Percakapan santai. Jangan dibuat seperti mereka sedang memperkenalkan diri kepada penonton.
 
-#### KLIP 4 — Pendatang Baru Keempat (35–48 detik)
-**Visual:** Dajja masuk ke cafe dengan santai. Ia melihat ada kursi kosong di dekat meja mereka, lalu mendekat dengan sopan. Ia belum mengenal siapa pun di sana.
+#### KLIP 3 — Rumor Pria Misterius (16–27 detik)
+**Visual:** Rosa memperlihatkan unggahan di ponselnya sekilas. Tidak perlu teks yang terbaca. Leonard dan Quinn melihat layar, lalu bereaksi.
+
+**Dialog:**
+- **Leonard:** "Oh, yang katanya ada pria misterius itu?"
+- **Rosa:** "Iya. Katanya banyak orang segan sama dia, tapi nggak ada yang tahu siapa orangnya."
+- **Quinn:** "Jangan-jangan cuma cerita yang dibesar-besarin."
+
+**Akting:** Penasaran dan sedikit heran, bukan ketakutan berlebihan. Mereka hanya mengetahui rumor, bukan identitas atau keberadaan orang tersebut.
+
+#### KLIP 4 — Dajja Datang (27–39 detik)
+**Visual:** Dajja masuk ke cafe dengan santai. Ia melihat kursi kosong di meja mereka dan mendekat dengan sopan.
 
 **Dialog:**
 - **Dajja:** "Permisi, kursi ini kosong?"
-- **Quinn:** "Kosong. Silakan."
-- **Dajja:** "Makasih. Gue Dajja. Baru pindah ke kota ini."
-- **Leonard:** "Oh, pendatang baru. Gue Leonard. Ini Quinn sama Rosa."
-- **Quinn:** "Welcome to DWS City." 
-- **Rosa:** "Baru pertama kali ke sini?"
+- **Quinn:** "Kosong. Mau gabung?"
+- **Dajja:** "Boleh. Gue Dajja. Baru pindah ke kota ini."
+- **Leonard:** "Leonard. Ini Quinn sama Rosa."
 
-**Akting:** Hangat, ringan, natural. Dajja tidak masuk dengan aura mengancam dan tidak menyadari bahwa mereka baru saja membicarakan dirinya.
+**Akting:** Dajja ramah dan santai. Leonard memperkenalkan dua temannya secara spontan. Tidak ada yang mengenali Dajja.
 
-#### KLIP 5 — Ironi yang Belum Mereka Sadari (48–60 detik)
-**Visual:** Dajja duduk bersama mereka. Mereka melanjutkan obrolan dan Quinn kembali menyinggung rumor tadi. Dajja menanggapi ringan. Akhiri dengan petunjuk sinematik untuk penonton saja: match cut dari Dajja yang tersenyum ke siluet pria dalam visual rumor yang sebelumnya terlihat di ponsel. Jangan tampilkan identitas baru atau membuat tiga karakter lain menyadarinya.
+#### KLIP 5 — Ironi di Meja yang Sama (39–53 detik)
+**Visual:** Dajja sudah duduk bersama mereka. Suasana mulai cair. Quinn kembali menyinggung rumor dengan nada bercanda.
 
 **Dialog:**
-- **Quinn:** "Tapi kalau beneran ketemu, gue nggak yakin bakal berani nyapa."
-- **Dajja** *(tersenyum santai)*: "Ya sapa aja. Siapa tahu orangnya ramah."
-- **Rosa:** "Lo optimis banget, Dajja."
+- **Quinn:** "Tapi kalau ketemu orangnya, gue juga belum tentu berani nyapa."
+- **Dajja** *(tersenyum ringan)*: "Ya sapa aja. Siapa tahu orangnya asik."
+- **Rosa:** "Hahaha. Gampang banget ngomongnya."
 
-**Ending:** Musik berhenti sesaat. Match cut singkat yang mengisyaratkan Dajja adalah sosok dalam rumor. Cut to black. Tidak ada narator yang menjelaskan twist.
+**Ending visual:** Close-up Dajja yang tersenyum alami. Cut singkat ke visual rumor: siluet pria misterius yang komposisi dan bentuk tubuhnya cocok dengan siluet Dajja pada shot sebelumnya. Kembali sekejap ke Dajja. Leonard, Quinn, dan Rosa tetap melanjutkan obrolan tanpa menyadari apa pun. Cut to black.
 
-### Catatan penyutradaraan
-- Leonard, Quinn, dan Rosa sudah saling mengenal sebelum episode dimulai. Tampilkan chemistry mereka sebagai kenalan yang sudah akrab, tanpa perlu menjelaskan kapan mereka bertemu.
-- Dajja adalah satu-satunya pendatang baru dalam kelompok adegan ini; ia belum mengenal siapa pun di DWS City.
-- Jangan membuat Dajja sengaja menyembunyikan identitas atau bertindak misterius.
-- Dajja tidak boleh terdengar mengancam, dingin, sombong, atau sedang memamerkan kekuatan.
-- Leonard, Quinn, dan Rosa belum tahu bahwa Dajja adalah sosok di balik rumor.
-- Jangan gunakan panggilan telepon dari orang yang sudah mengenal Dajja; itu bertentangan dengan gagasan bahwa ia pendatang baru yang belum diperkenalkan ke lingkungan kota.
-- Reveal di akhir adalah petunjuk visual untuk penonton, bukan pengungkapan di depan karakter lain.
-- Jangan menetapkan pekerjaan, tempat tinggal, hubungan tambahan, atau latar belakang baru untuk keempat karakter tanpa persetujuan pengguna.
+**Efek ending:** Penonton mendapat petunjuk kuat bahwa Dajja adalah pria dalam rumor. Jangan tambahkan dialog penjelas atau membuat Dajja berubah menjadi sosok dingin/menyeramkan.
 
-### Catatan efisiensi generate
-- Klip 1 cocok untuk Veo 3.1 Lite bila hanya membutuhkan establishing shot tanpa dialog (10 detik, 10 kredit; manfaatkan durasi penuh atau pilih Omni bila ingin durasi lebih pendek).
-- Klip 2–5 lebih cocok diuji dengan Omni 1.2 Flash karena durasi dapat dipilih 3–10 detik dan dialog perlu dipadatkan sesuai timing.
-- Target durasi di atas adalah durasi edit akhir. Durasi output generate dapat berbeda; jangan memaksa dialog panjang masuk ke klip pendek.
-- Finalisasi prompt Google Flow dilakukan setelah naskah dan blocking disetujui pengguna.
+### Catatan penyutradaraan dan kontinuitas
+- Leonard, Quinn, dan Rosa sudah saling mengenal sebelum episode dimulai. Tampilkan chemistry yang wajar, bukan perkenalan pertama.
+- Hanya Dajja yang pendatang baru. Ia belum mengenal siapa pun di DWS City.
+- Dajja datang untuk menjalani kehidupan normal; ia tidak sengaja mencari Leonard, Quinn, atau Rosa.
+- Dajja tidak sedang menyembunyikan identitas, tidak memancing rasa takut, dan tidak berpura-pura lemah.
+- Dajja tetap enjoyable, humble, santai, dan mudah bergaul.
+- Leonard, Quinn, dan Rosa belum mengetahui bahwa Dajja adalah sosok di balik rumor.
+- Jangan menetapkan pekerjaan, tempat tinggal, keluarga, hubungan romantis, atau latar belakang baru bagi karakter tanpa persetujuan pengguna.
+- Jangan mengandalkan teks ponsel yang harus terbaca. Cerita harus tetap dipahami melalui dialog dan akting.
+- Reveal visual adalah petunjuk bagi penonton saja; karakter lain tidak boleh bereaksi seolah sudah mengetahui rahasia itu.
 
+### Rencana durasi dan kredit Google Flow
+- Klip 1: Omni 1.2 Flash sekitar 6 detik untuk menghindari output 10 detik yang tidak seluruhnya dibutuhkan. Veo 3.1 Lite bisa dipakai jika memang ingin memanfaatkan establishing shot 10 detik dengan biaya 10 kredit.
+- Klip 2–5: prioritaskan Omni 1.2 Flash; pilih durasi 3–10 detik sesuai panjang dialog dan ruang reaksi.
+- Veo 3.1 Lite menghasilkan 10 detik otomatis dengan biaya 10 kredit. Jangan memilihnya untuk klip dialog pendek jika sebagian besar durasinya akan terbuang.
+- Biaya Omni 1.2 Flash belum dicatat; periksa harga aktual yang ditampilkan Flow sebelum generate.
+- Durasi di atas adalah target edit. Sesuaikan panjang dialog dengan durasi generate agar tidak terdengar terburu-buru.
+- Prompt produksi final dibuat setelah naskah disetujui pengguna.
 
 ## 9. Register Status Produksi
 
