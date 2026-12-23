@@ -36,6 +36,26 @@
 
 Lakukan tes perbandingan pada adegan yang sama sebelum mengubah standar model. Nilai konsistensi identitas, ekspresi, sinkronisasi dialog, kualitas suara, gerakan, dan kemudahan penyambungan.
 
+
+## 2A. Durasi Generate dan Kredit — Catatan Pengguna
+
+Berdasarkan opsi yang pengguna lihat di Google Flow:
+
+| Model | Pilihan/durasi output | Biaya kredit |
+|---|---|---|
+| Omni 1.2 Flash | Pengguna dapat memilih generate video 3–10 detik | Biaya per pilihan belum dicatat; periksa angka aktual di Flow sebelum generate |
+| Veo 3.1 Lite | Otomatis menghasilkan video 10 detik | 10 kredit per generate |
+
+### Aturan perencanaan kredit
+- Catat durasi klip yang benar-benar dibutuhkan sebelum memilih model.
+- Gunakan Omni 1.2 Flash ketika durasi pendek 3–10 detik membantu menghindari bagian video yang tidak terpakai.
+- Gunakan Veo 3.1 Lite dengan asumsi output tetap 10 detik dan biaya 10 kredit; pilih untuk klip yang memang dapat memanfaatkan durasi tersebut.
+- Jangan mengasumsikan biaya Omni 1.2 Flash sama dengan biaya Veo 3.1 Lite. Biaya Omni belum ditetapkan dalam catatan ini.
+- Sebelum satu episode digenerate, buat estimasi jumlah klip, model, durasi output, dan total kredit berdasarkan harga yang tampil di akun saat itu.
+- Jika satu klip Veo 3.1 Lite hanya membutuhkan beberapa detik dalam edit akhir, pertimbangkan Omni 1.2 Flash agar tidak membayar output 10 detik yang sebagian besar tidak digunakan, selama kualitasnya sesuai.
+- Catatan durasi dan kredit ini berasal dari opsi yang dilaporkan pengguna dan perlu diperbarui jika pilihan di Google Flow berubah.
+
+
 ## 3. Persiapan Sebelum Generate
 
 Sebelum membuat prompt:
