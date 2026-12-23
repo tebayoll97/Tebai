@@ -22,11 +22,11 @@ Season pertama memperkenalkan kehidupan modern para karakter DWS di DWS City. Pe
 
 ### EP001 — Hari Pertama di DWS City
 - **Tema:** Perkenalan dunia modern DWS City dan rumor tentang Dajja.
-- **Premis:** Leonard, Quinn, Rosa, dan Dajja sama-sama pendatang baru di DWS City dan belum saling mengenal. Mereka bertemu secara kebetulan di DWS Cafe. Dalam obrolan awal, Leonard, Quinn, dan Rosa membahas rumor luas tentang seorang pria yang terkenal menakutkan. Semua orang tahu cerita tentangnya, tetapi tidak ada yang mengenali atau mengetahui identitas aslinya. Dajja ikut berkenalan dan bergabung dalam suasana santai tanpa mereka sadari bahwa pria dalam rumor itu sebenarnya dirinya. Penonton perlahan diberi petunjuk tentang identitas Dajja.
+- **Premis:** Leonard, Quinn, dan Rosa sudah saling mengenal dan merupakan bagian dari kehidupan di DWS City. Saat mereka sedang berkumpul di DWS Cafe, Dajja tiba sebagai pendatang baru yang belum mengenal siapa pun di kota itu. Obrolan mereka beralih ke rumor luas tentang seorang pria yang terkenal menakutkan. Semua orang tahu cerita tentangnya, tetapi tidak ada yang mengenali atau mengetahui identitas aslinya. Dajja kemudian berkenalan dengan mereka tanpa mereka sadari bahwa pria dalam rumor itu sebenarnya dirinya. Penonton perlahan diberi petunjuk tentang identitas Dajja.
 - **Karakter terkunci:** Leonard (Fighter), Quinn (Rider), Rosa (Shooter), dan Dajja (Special Hero).
-- **Fungsi pemeran:** Keempat karakter adalah pendatang baru di DWS City dan baru pertama kali bertemu satu sama lain dalam episode ini. Leonard, Quinn, dan Rosa memulai obrolan tentang rumor; Dajja kemudian berkenalan dengan mereka. Belum ada persahabatan atau hubungan sebelumnya yang diasumsikan. Detail kepribadian dan hubungan antar karakter selain karakterisasi Dajja yang sudah disetujui belum ditetapkan.
+- **Fungsi pemeran:** Hanya Dajja yang merupakan pendatang baru di DWS City. Leonard, Quinn, dan Rosa sudah saling mengenal sebelum cerita dimulai. Dajja belum mengenal siapa pun di kota itu dan baru pertama kali bertemu mereka dalam episode ini. Detail kepribadian dan hubungan antar karakter selain karakterisasi Dajja yang sudah disetujui belum ditetapkan.
 - **Lokasi utama:** DWS Cafe. Kota diperkenalkan melalui establishing shot sebelum pertemuan mereka.
-- **Konflik:** Kontras antara reputasi menakutkan pria dalam rumor dan sikap santai Dajja yang baru saja mereka temui sebagai sesama pendatang.
+- **Konflik:** Kontras antara reputasi menakutkan pria dalam rumor dan sikap santai Dajja yang baru mereka kenal sebagai pendatang baru.
 - **Ending:** Beri penonton petunjuk visual atau audio yang menghubungkan Dajja dengan sosok dalam rumor. Leonard, Quinn, dan Rosa belum menyadarinya. Akhiri dengan cliffhanger.
 - **Status:** Pemeran EP001 terkunci; arah cerita dan karakterisasi inti Dajja disetujui. Sinopsis rinci, dialog, pembagian scene, dan prompt produksi belum final.
 
@@ -138,7 +138,7 @@ Gunakan episode-template.md untuk struktur rinci.
 - Karakter diperkenalkan bertahap agar setiap tokoh mendapat ruang.
 - Hindari mengulang jenis konflik dan punchline yang sama terus-menerus.
 - Catat perubahan penting pada personality bible dan world building.
-- Untuk EP001, Leonard, Quinn, Rosa, dan Dajja sama-sama pendatang baru di DWS City dan baru pertama kali bertemu; jangan menulis mereka seolah sudah berteman atau saling mengenal.
+- Untuk EP001, hanya Dajja yang pendatang baru di DWS City. Leonard, Quinn, dan Rosa sudah saling mengenal sebelum cerita dimulai. Jangan menulis Leonard, Quinn, dan Rosa seolah baru pertama kali bertemu.
 - Rumor tentang pria misterius merupakan pengetahuan umum di DWS City. Banyak orang tahu ceritanya, tetapi tidak mengenali identitas pria itu.
 - Dajja adalah pria di balik rumor tersebut. Orang-orang dapat meremehkan atau memandang rendah Dajja karena tidak menyangka dialah sosok yang mereka bicarakan.
 - Dajja bersifat enjoyable, humble, santai, dan mudah bergaul. Ia tidak berusaha menakut-nakuti orang atau menunjukkan siapa dirinya.
@@ -155,10 +155,10 @@ Gunakan episode-template.md untuk struktur rinci.
 **Target durasi:** sekitar 55–60 detik  
 **Pemeran:** Leonard (Fighter), Quinn (Rider), Rosa (Shooter), Dajja (Special Hero)  
 **Lokasi utama:** DWS Cafe, DWS City  
-**Kontinuitas:** Keempat karakter adalah pendatang baru di kota dan baru pertama kali bertemu. Tidak ada hubungan pertemanan sebelumnya yang diasumsikan.
+**Kontinuitas:** Hanya Dajja yang pendatang baru di DWS City. Leonard, Quinn, dan Rosa sudah saling mengenal sebelum cerita dimulai. Dajja belum mengenal siapa pun di kota itu.
 
 ### Premis versi revisi
-Pada hari pertama mereka di DWS City, Leonard, Quinn, dan Rosa kebetulan berada di DWS Cafe. Mereka belum saling kenal, tetapi mulai mengobrol setelah menyadari bahwa mereka sama-sama baru tiba di kota. Obrolan ringan beralih ke cerita viral tentang seorang pria misterius yang ditakuti banyak orang. Dajja, pendatang baru lain, datang dan berkenalan dengan mereka. Mereka tidak tahu bahwa orang yang sedang mereka bicarakan adalah Dajja sendiri.
+Leonard, Quinn, dan Rosa sedang berkumpul di DWS Cafe sebagai orang-orang yang sudah saling mengenal. Obrolan mereka beralih ke cerita viral tentang seorang pria misterius yang ditakuti banyak orang. Dajja, pendatang baru di DWS City, masuk ke cafe dan meminta izin untuk duduk. Ia lalu berkenalan dengan mereka. Mereka tidak tahu bahwa orang yang sedang mereka bicarakan adalah Dajja sendiri.
 
 ### Naskah dan pembagian klip
 
@@ -168,57 +168,57 @@ Pada hari pertama mereka di DWS City, Leonard, Quinn, dan Rosa kebetulan berada 
 **Fungsi:** Memperkenalkan kota dan lokasi utama.
 
 #### KLIP 2 — Sama-sama Pendatang (7–20 detik)
-**Visual:** Di dalam DWS Cafe. Leonard, Quinn, dan Rosa berada di area meja yang sama tetapi belum saling mengenal. Mereka mulai berbicara secara spontan, bukan seperti kelompok teman lama.
+**Visual:** Di dalam DWS Cafe. Leonard, Quinn, dan Rosa sudah duduk bersama dan terlihat akrab sewajarnya sebagai orang yang saling mengenal. Mereka sedang menikmati waktu santai.
 
 **Dialog:**
-- **Quinn:** "Lo juga baru sampai di kota ini?"
-- **Leonard:** "Iya. Baru hari ini. Masih nyari-nyari tempat yang enak."
-- **Rosa:** "Sama. Gue kira cuma gue yang belum kenal siapa-siapa di sini."
-- **Quinn:** "Berarti kita senasib, dong."
+- **Quinn:** "Gue masih heran, tiap hari ada aja cerita aneh di kota ini."
+- **Leonard:** "Namanya juga DWS City. Nggak pernah kehabisan bahan obrolan."
+- **Rosa:** "Eh, ngomong-ngomong, kalian udah lihat cerita yang lagi ramai itu belum?"
 
 **Akting:** Canggung ringan di awal, lalu mulai nyaman. Jangan terlalu akrab atau berlebihan.
 
 #### KLIP 3 — Rumor Kota (20–35 detik)
-**Visual:** Mereka mulai santai. Salah satu dari mereka melihat unggahan berita/rumor di layar ponsel. Jangan tampilkan teks yang harus dibaca penonton; fokus pada reaksi dan percakapan.
+**Visual:** Mereka melanjutkan obrolan. Rosa menunjukkan unggahan rumor di ponselnya. Jangan tampilkan teks yang harus dibaca penonton; fokus pada reaksi dan percakapan.
 
 **Dialog:**
-- **Rosa:** "Eh, kalian sempat lihat cerita yang lagi viral itu?"
-- **Leonard:** "Yang mana?"
-- **Rosa:** "Katanya ada pria misterius di kota ini. Banyak orang takut sama dia, tapi nggak ada yang tahu siapa orangnya."
-- **Quinn:** "Gue juga sempat lihat. Ceritanya serem banget. Tapi nggak tahu itu beneran atau cuma dibesar-besarin."
+- **Leonard:** "Yang soal pria misterius itu?"
+- **Rosa:** "Iya. Katanya banyak orang takut sama dia, tapi nggak ada yang tahu siapa orangnya."
+- **Quinn:** "Gue juga dengar. Tapi belum tentu semuanya benar. Bisa aja ceritanya dibesar-besarin." 
 
 **Akting:** Penasaran, bukan ketakutan berlebihan. Mereka membicarakan rumor yang mereka lihat/ dengar, bukan pengalaman pribadi bertemu pria itu.
 
 #### KLIP 4 — Pendatang Baru Keempat (35–48 detik)
-**Visual:** Dajja masuk ke cafe dengan santai, melihat area tempat duduk, lalu mendekat dengan sopan. Ia belum mengenal siapa pun di sana.
+**Visual:** Dajja masuk ke cafe dengan santai. Ia melihat ada kursi kosong di dekat meja mereka, lalu mendekat dengan sopan. Ia belum mengenal siapa pun di sana.
 
 **Dialog:**
 - **Dajja:** "Permisi, kursi ini kosong?"
 - **Quinn:** "Kosong. Silakan."
-- **Dajja:** "Makasih. Gue Dajja. Baru sampai di kota ini."
-- **Leonard:** "Leonard. Gue juga baru hari ini."
-- **Rosa:** "Rosa. Kayaknya kita sama-sama pendatang baru, ya."
+- **Dajja:** "Makasih. Gue Dajja. Baru pindah ke kota ini."
+- **Leonard:** "Oh, pendatang baru. Gue Leonard. Ini Quinn sama Rosa."
+- **Quinn:** "Welcome to DWS City." 
+- **Rosa:** "Baru pertama kali ke sini?"
 
 **Akting:** Hangat, ringan, natural. Dajja tidak masuk dengan aura mengancam dan tidak menyadari bahwa mereka baru saja membicarakan dirinya.
 
 #### KLIP 5 — Ironi yang Belum Mereka Sadari (48–60 detik)
-**Visual:** Dajja duduk bersama mereka. Obrolan berlanjut santai. Quinn menyinggung rumor sekali lagi. Dajja menanggapi ringan. Akhiri dengan petunjuk sinematik untuk penonton saja: match cut dari Dajja yang tersenyum ke siluet pria dalam visual rumor yang sebelumnya terlihat di ponsel. Jangan tampilkan identitas baru atau membuat tiga karakter lain menyadarinya.
+**Visual:** Dajja duduk bersama mereka. Mereka melanjutkan obrolan dan Quinn kembali menyinggung rumor tadi. Dajja menanggapi ringan. Akhiri dengan petunjuk sinematik untuk penonton saja: match cut dari Dajja yang tersenyum ke siluet pria dalam visual rumor yang sebelumnya terlihat di ponsel. Jangan tampilkan identitas baru atau membuat tiga karakter lain menyadarinya.
 
 **Dialog:**
-- **Quinn:** "Ngomong-ngomong, semoga kita nggak ketemu orang misterius yang tadi."
-- **Dajja** *(tersenyum kecil)*: "Kalau ketemu, ya kenalan aja. Siapa tahu orangnya biasa aja."
-- **Leonard:** "Hahaha. Bisa jadi."
+- **Quinn:** "Tapi kalau beneran ketemu, gue nggak yakin bakal berani nyapa."
+- **Dajja** *(tersenyum santai)*: "Ya sapa aja. Siapa tahu orangnya ramah."
+- **Rosa:** "Lo optimis banget, Dajja."
 
 **Ending:** Musik berhenti sesaat. Match cut singkat yang mengisyaratkan Dajja adalah sosok dalam rumor. Cut to black. Tidak ada narator yang menjelaskan twist.
 
 ### Catatan penyutradaraan
-- Jangan membuat ketiganya seolah sudah berteman; mereka baru saling kenal di cafe.
+- Leonard, Quinn, dan Rosa sudah saling mengenal sebelum episode dimulai. Tampilkan chemistry mereka sebagai kenalan yang sudah akrab, tanpa perlu menjelaskan kapan mereka bertemu.
+- Dajja adalah satu-satunya pendatang baru dalam kelompok adegan ini; ia belum mengenal siapa pun di DWS City.
 - Jangan membuat Dajja sengaja menyembunyikan identitas atau bertindak misterius.
 - Dajja tidak boleh terdengar mengancam, dingin, sombong, atau sedang memamerkan kekuatan.
 - Leonard, Quinn, dan Rosa belum tahu bahwa Dajja adalah sosok di balik rumor.
 - Jangan gunakan panggilan telepon dari orang yang sudah mengenal Dajja; itu bertentangan dengan gagasan bahwa ia pendatang baru yang belum diperkenalkan ke lingkungan kota.
 - Reveal di akhir adalah petunjuk visual untuk penonton, bukan pengungkapan di depan karakter lain.
-- Belum ada pekerjaan, tempat tinggal, hubungan, atau latar belakang tambahan yang ditetapkan untuk keempat karakter.
+- Jangan menetapkan pekerjaan, tempat tinggal, hubungan tambahan, atau latar belakang baru untuk keempat karakter tanpa persetujuan pengguna.
 
 ### Catatan efisiensi generate
 - Klip 1 cocok untuk Veo 3.1 Lite bila hanya membutuhkan establishing shot tanpa dialog (10 detik, 10 kredit; manfaatkan durasi penuh atau pilih Omni bila ingin durasi lebih pendek).
