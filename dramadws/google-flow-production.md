@@ -1,0 +1,225 @@
+# DRAMA DWS — GOOGLE FLOW PRODUCTION GUIDE
+
+> Standar teknis untuk memproduksi klip DRAMA DWS di Google Flow.
+> Tujuan: menghasilkan klip yang konsisten, mudah dievaluasi, dan dapat dirangkai sesuai urutan tanpa harus memperbaiki teks atau elemen visual secara manual.
+> Status: Standar kerja awal. Pengaturan model dan fitur dapat disesuaikan dengan ketersediaan di akun Google Flow.
+
+## 1. Prinsip Produksi
+
+1. Cerita dan akting karakter menjadi prioritas utama.
+2. Setiap adegan dibuat sebagai prompt/klip terpisah.
+3. Gunakan Ref Char DWS sebagai acuan identitas karakter.
+4. Jangan menambahkan karakter, dialog, tulisan, subtitle, logo, atau properti penting yang tidak diminta.
+5. Pertahankan lokasi, pakaian, posisi, properti, pencahayaan, dan suasana antar-klip yang berkesinambungan.
+6. Buat aksi sesederhana mungkin agar hasil generasi lebih stabil.
+7. Setiap klip harus memiliki awal dan akhir yang jelas untuk memudahkan penyambungan.
+8. Jangan menganggap hasil generasi otomatis benar. Periksa wajah, suara, dialog, gerakan, dan kontinuitas sebelum menetapkan klip final.
+
+## 2. Model Produksi
+
+### Standar awal
+
+- **Model utama yang direkomendasikan:** Omni Flash 1.2 untuk adegan utama yang membutuhkan kontrol dan kesinambungan lebih banyak.
+- **Alternatif hemat:** Veo 3.1 Lite untuk adegan sederhana, establishing shot, suasana lokasi, dan klip pendukung.
+- **Catatan:** Ketersediaan fitur, durasi, resolusi, referensi, dan biaya dapat berubah sesuai versi produk, wilayah, serta paket akun. Periksa opsi aktual yang muncul di Flow sebelum produksi.
+
+### Pemilihan model berdasarkan adegan
+
+| Jenis adegan | Pilihan awal |
+|---|---|
+| Dialog dua karakter | Omni Flash 1.2 |
+| Reaksi wajah dan akting | Omni Flash 1.2 |
+| Interaksi dengan blocking sederhana | Omni Flash 1.2 |
+| Establishing shot kota atau lokasi | Veo 3.1 Lite |
+| Suasana kafe, kantor, apartemen tanpa dialog | Veo 3.1 Lite |
+| Adegan pendukung sederhana | Veo 3.1 Lite |
+
+Lakukan tes perbandingan pada adegan yang sama sebelum mengubah standar model. Nilai konsistensi identitas, ekspresi, sinkronisasi dialog, kualitas suara, gerakan, dan kemudahan penyambungan.
+
+## 3. Persiapan Sebelum Generate
+
+Sebelum membuat prompt:
+- Tetapkan judul dan tujuan adegan.
+- Tentukan karakter yang benar-benar tampil.
+- Siapkan gambar referensi karakter yang tepat.
+- Tetapkan lokasi dan deskripsi visualnya.
+- Tetapkan dialog final beserta pembicaranya.
+- Tentukan posisi awal dan akhir karakter.
+- Tentukan durasi klip yang realistis untuk aksi dan dialog.
+- Tentukan rasio video sesuai kebutuhan TikTok; standar publikasi serial adalah vertikal 9:16 kecuali ada keputusan khusus.
+
+Jangan mulai generate sebelum dialog dan pembagian adegan cukup jelas.
+
+## 4. Sistem Referensi Karakter
+
+Untuk setiap karakter yang muncul:
+1. Gunakan gambar Ref Char DWS yang sesuai.
+2. Sebutkan nick karakter secara eksplisit di prompt.
+3. Tegaskan bahwa referensi menentukan identitas wajah, rambut, ciri khas, pakaian, dan proporsi.
+4. Jangan mengganti pakaian atau penampilan kecuali naskah memang meminta perubahan.
+5. Jangan menambahkan senjata atau perlengkapan tempur.
+6. Jangan mengubah karakter menjadi orang lain atau membuat versi alternatif.
+7. Jika dua atau lebih karakter tampil, jelaskan identitas dan posisi masing-masing secara terpisah.
+
+Jika Flow menyediakan fitur referensi gambar atau elemen karakter, gunakan referensi yang sama untuk seluruh klip terkait. Jangan mengandalkan nama karakter saja untuk menjaga identitas.
+
+## 5. Kunci Lokasi dan Properti
+
+Setiap lokasi yang berulang harus mempunyai deskripsi dasar yang konsisten.
+
+Catat:
+- Nama lokasi.
+- Interior atau eksterior.
+- Tata ruang dan posisi pintu/jendela.
+- Furnitur dan properti penting.
+- Warna dominan dan material.
+- Waktu, cuaca, dan pencahayaan.
+- Suasana dan ambience.
+
+Untuk adegan lanjutan:
+- Ulangi deskripsi inti lokasi dalam prompt.
+- Pertahankan properti yang sudah ada.
+- Jangan memindahkan meja, kursi, pintu, atau benda penting tanpa alasan.
+- Pastikan posisi karakter masuk akal terhadap akhir klip sebelumnya.
+
+## 6. Format Prompt Wajib
+
+Setiap scene harus diberikan sebagai prompt mandiri yang siap disalin.
+
+Gunakan urutan berikut:
+
+### A. FORMAT DAN DURASI
+- Video vertikal 9:16.
+- Durasi: [durasi yang dipilih].
+- Gaya visual: realistis, sinematik, dan sesuai dunia modern DWS City.
+
+### B. REFERENSI DAN IDENTITAS
+- Karakter: [nick].
+- Gunakan gambar referensi yang disediakan.
+- Pertahankan wajah, rambut, pakaian, ciri khas, dan proporsi.
+- Jangan menambahkan karakter lain.
+
+### C. LOKASI DAN SUASANA
+- Lokasi: [nama lokasi].
+- Deskripsi lingkungan: [detail visual].
+- Waktu dan pencahayaan: [detail].
+- Ambience: [suara lingkungan].
+
+### D. BLOCKING DAN AKSI
+- Posisi awal setiap karakter.
+- Arah pandang dan jarak antarkarakter.
+- Aksi yang dilakukan, secara berurutan.
+- Ekspresi dan bahasa tubuh.
+- Posisi akhir saat klip selesai.
+
+### E. DIALOG DAN SUARA
+- Tulis dialog persis sesuai naskah.
+- Cantumkan nick pembicara sebelum setiap kalimat.
+- Jelaskan emosi, tempo, volume, dan karakter suara.
+- Karakter yang tidak sedang berbicara tidak boleh mengambil alih dialog.
+- Jangan menambahkan narator, improvisasi, atau kalimat tambahan.
+- Gunakan bahasa gaul Jakarta gue–lo yang natural.
+
+### F. KAMERA DAN AUDIO
+- Ukuran shot dan sudut kamera.
+- Gerakan kamera bila diperlukan.
+- Pencahayaan dan fokus.
+- Ambience dan efek suara.
+- Musik hanya jika memang direncanakan.
+
+### G. BATASAN
+- Tidak ada subtitle atau teks layar kecuali diminta.
+- Tidak ada watermark, logo, atau tulisan acak.
+- Tidak ada karakter tambahan.
+- Tidak ada perubahan kostum atau identitas.
+- Tidak ada senjata atau perlengkapan tempur.
+- Tidak ada perpindahan lokasi yang tidak diperintahkan.
+
+### H. KONTINUITAS AKHIR
+- Jelaskan keadaan terakhir klip.
+- Jelaskan arah pandang dan posisi karakter.
+- Jelaskan properti yang sedang dipegang atau digunakan.
+- Pastikan keadaan akhir dapat menjadi awal yang masuk akal untuk klip selanjutnya.
+
+## 7. Standar Dialog dan Audio
+
+- Dialog harus terdengar seperti percakapan, bukan pembacaan naskah.
+- Gunakan kalimat pendek dan wajar.
+- Berikan jeda ketika diperlukan untuk reaksi atau punchline.
+- Tentukan pembicara dengan jelas.
+- Jangan menumpuk terlalu banyak dialog dalam satu klip.
+- Hindari dua karakter berbicara bersamaan kecuali memang disengaja.
+- Jangan menambahkan musik keras yang menutupi percakapan.
+- Jika tidak ada dialog, jangan menciptakan dialog atau narasi tambahan.
+
+## 8. Standar Kamera dan Akting
+
+- Pilih framing yang membuat ekspresi dan aksi mudah dibaca.
+- Gunakan medium shot atau close-up untuk percakapan dan reaksi bila sesuai.
+- Gunakan wide shot untuk memperkenalkan lokasi atau posisi kelompok.
+- Hindari gerakan kamera rumit yang tidak membantu cerita.
+- Pastikan karakter yang berbicara terlihat atau jelas posisinya.
+- Hindari gerakan tangan dan interaksi objek yang terlalu kompleks jika tidak diperlukan.
+- Beri ruang visual untuk reaksi setelah punchline.
+
+## 9. Sistem Penyambungan Antarklip
+
+Rancang klip sebagai rangkaian yang berkesinambungan.
+
+### Akhir klip sebelumnya
+Catat:
+- Posisi masing-masing karakter.
+- Arah tubuh dan pandangan.
+- Ekspresi terakhir.
+- Posisi properti.
+- Gerakan yang sedang berlangsung.
+- Suasana audio dan lokasi.
+
+### Awal klip berikutnya
+- Mulai dari kondisi yang sama atau jelaskan transisi yang disengaja.
+- Jangan mengulang aksi yang sudah selesai.
+- Jangan membuat karakter berpindah tempat secara tiba-tiba.
+- Pertahankan arah pandang dan posisi properti.
+- Jika berpindah sudut kamera, pastikan ruang dan blocking tetap masuk akal.
+
+Jika adegan memerlukan potongan waktu atau lokasi, tuliskan sebagai transisi yang disengaja, bukan sambungan langsung.
+
+## 10. Aturan Output dari Assistant
+
+Saat menyiapkan episode untuk pengguna:
+1. Tampilkan ringkasan cerita dan daftar karakter terlebih dahulu.
+2. Tampilkan naskah dialog final untuk diperiksa.
+3. Setelah naskah disetujui, berikan prompt tiap scene secara terpisah.
+4. Satu blok prompt hanya untuk satu klip.
+5. Jangan gabungkan beberapa scene ke dalam satu prompt jika pengguna meminta generate terpisah.
+6. Setiap prompt harus lengkap dan mandiri; jangan memakai instruksi seperti "lanjutkan seperti prompt sebelumnya" tanpa mengulang detail penting.
+7. Pastikan semua dialog, nama karakter, dan aksi cocok dengan naskah yang disetujui.
+8. Jangan meminta pengguna mengedit teks, subtitle, atau elemen visual setelah generate. Rancang prompt untuk menghindari kebutuhan itu sejak awal.
+9. Bila hasil generasi memiliki kesalahan, identifikasi masalah spesifik dan revisi prompt terkait saja.
+
+## 11. Pemeriksaan Hasil Generate
+
+Periksa setiap klip:
+
+- [ ] Wajah dan identitas karakter benar.
+- [ ] Rambut, pakaian, dan ciri khas konsisten.
+- [ ] Tidak ada karakter tambahan.
+- [ ] Lokasi dan properti sesuai.
+- [ ] Aksi dan blocking sesuai.
+- [ ] Ekspresi dan bahasa tubuh sesuai.
+- [ ] Dialog diucapkan oleh karakter yang benar.
+- [ ] Tidak ada dialog tambahan atau kata yang hilang.
+- [ ] Suara dan sinkronisasi cukup baik.
+- [ ] Kamera dan pencahayaan sesuai.
+- [ ] Tidak ada teks, subtitle, logo, atau watermark yang tidak diminta.
+- [ ] Akhir klip cocok untuk sambungan berikutnya.
+
+Status hasil:
+- **FINAL:** layak digunakan.
+- **REGENERATE:** ada kesalahan penting pada identitas, dialog, aksi, atau visual.
+- **REVISE PROMPT:** konsep benar tetapi instruksi perlu diperjelas.
+- **ALT TAKE:** hasil alternatif yang memang sengaja dibuat.
+
+## 12. Prinsip Utama
+
+Prompt yang baik bukan prompt yang paling panjang, tetapi prompt yang paling jelas dan tidak saling bertentangan. Utamakan satu aksi utama, dialog yang terukur, identitas karakter yang terkunci, dan sambungan klip yang direncanakan.
