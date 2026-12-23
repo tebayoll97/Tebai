@@ -244,6 +244,77 @@ Gunakan urutan berikut:
 - Jelaskan properti yang sedang dipegang atau digunakan.
 - Pastikan keadaan akhir dapat menjadi awal yang masuk akal untuk klip selanjutnya.
 
+
+## 6A. Template Prompt Produksi — Format Favorit Pengguna
+
+Gunakan struktur ini sebagai format utama saat menyiapkan prompt klip DRAMA DWS. Setiap klip dibuat dalam satu blok prompt mandiri yang siap disalin ke Google Flow. Pertahankan semua elemen berikut; detailnya disesuaikan dengan kebutuhan adegan.
+
+### 1. Judul dan Format
+- Nama serial, nomor episode, nomor klip, dan judul adegan.
+- Model, durasi generate, rasio video (umumnya vertikal 9:16), dan gaya visual.
+- Pastikan durasi cukup untuk aksi, dialog, dan reaksi.
+
+### 2. Referensi
+- Sebutkan nama karakter yang tampil dan instruksikan Flow untuk mengikuti gambar Ref Char DWS yang diunggah.
+- Jangan mendeskripsikan ulang atau menebak penampilan fisik karakter jika pengguna mengunggah referensinya langsung ke Flow.
+- Instruksikan agar identitas visual dari referensi dipertahankan dan jangan menambahkan karakter lain.
+- Sebutkan gambar referensi lokasi yang digunakan dan tegaskan bahwa desain serta tata ruangnya harus dipertahankan.
+
+### 3. Kondisi Awal Adegan
+- Jelaskan kapan adegan dimulai dan apa yang sudah terjadi sebelum klip.
+- Tetapkan posisi awal setiap karakter, posisi duduk/berdiri, arah tubuh dan pandangan.
+- Catat properti penting dan posisi benda agar klip dapat tersambung dengan klip sebelumnya.
+
+### 4. Mood Adegan
+- Nyatakan suasana utama secara eksplisit, misalnya santai, playful, canggung, tegang, mengharukan, atau misterius.
+- Jika mood berubah, jelaskan kapan dan bagaimana perubahannya.
+- Bedakan mood adegan dari kepribadian masing-masing karakter.
+
+### 5. Karakter dan Arahan Akting
+- Jelaskan kepribadian, energi sosial, ekspresi, bahasa tubuh, dan sikap setiap karakter yang tampil.
+- Arahan harus sesuai personality bible dan keputusan yang sudah disetujui.
+- Hindari arahan generik yang bertentangan dengan karakter. Untuk Dajja, misalnya, jangan menyamakan kalem dengan pendiam, datar, atau berbicara lembek.
+- Jelaskan dinamika antarkarakter: siapa yang mendukung, menentang, netral, menghindar, atau menengahi.
+
+### 6. Dialog dan Intonasi
+- Tulis setiap dialog persis sesuai naskah, dengan nama pembicara.
+- Berikan arahan delivery untuk SETIAP baris dialog secara terpisah.
+- Arahan per baris meliputi emosi/intensi, intonasi, tempo, volume/energi, penekanan kata, dan jeda bila diperlukan.
+- Jelaskan reaksi karakter yang sedang tidak berbicara bila penting.
+- Jangan menambahkan improvisasi, narator, atau dialog latar yang tidak diminta.
+
+### 7. Kamera dan Blocking
+- Tetapkan shot pembuka, framing, sudut kamera, dan pergerakan kamera.
+- Tentukan kapan kamera berpindah fokus ke pembicara atau reaksi karakter.
+- Jelaskan blocking dan urutan aksi secara runtut.
+- Pastikan perpindahan shot tidak membuat posisi karakter atau properti berubah tanpa alasan.
+- Tentukan komposisi dan kondisi visual pada akhir klip.
+
+### 8. BGM, Ambience, dan SFX
+- **BGM/backsound:** genre, mood, intensitas, dan timing musik masuk, berubah, diturunkan, atau berhenti.
+- **Ambience:** suara lingkungan sesuai lokasi dan situasi.
+- **SFX:** efek yang mendukung aksi, komedi, reaksi, atau transisi.
+- Jelaskan perubahan audio pada momen penting.
+- Dialog harus tetap dominan dan jelas. Hindari musik atau efek yang menutupi percakapan.
+- Jaga kontinuitas audio dengan klip lain yang berlangsung di lokasi dan waktu yang sama.
+
+### 9. Batasan
+- Tegaskan hal yang tidak boleh berubah atau ditambahkan: dialog, identitas visual, lokasi, kostum, properti, karakter tambahan, teks layar, subtitle, logo, watermark, narator, atau efek yang tidak diminta.
+- Larangan harus spesifik terhadap risiko adegan; jangan menumpuk larangan yang tidak relevan.
+
+### 10. Kondisi Akhir dan Kontinuitas
+- Jelaskan ekspresi, posisi, arah pandang, gerakan, dan properti pada akhir klip.
+- Pastikan kondisi akhir dapat menjadi awal yang masuk akal untuk klip selanjutnya.
+- Jika ada cliffhanger atau transisi khusus, jelaskan secara eksplisit.
+
+### Aturan penyajian
+- Gunakan heading yang jelas dan urutan bagian di atas.
+- Tulis prompt dalam bahasa yang mudah dipahami Google Flow; dialog tetap dalam bahasa yang ditetapkan naskah.
+- Satu blok prompt untuk satu klip, lengkap dan siap salin.
+- Jangan menghilangkan elemen penting hanya demi memendekkan prompt. Namun, hindari pengulangan yang tidak perlu dan instruksi yang saling bertentangan.
+- Untuk adegan tanpa dialog, bagian dialog tetap menjelaskan bahwa tidak ada dialog/narator, dan audio tetap memuat BGM, ambience, serta SFX sesuai kebutuhan.
+- Template ini menjadi standar format prompt favorit pengguna untuk produksi DRAMA DWS selanjutnya.
+
 ## 7. Standar Dialog dan Audio
 
 - Dialog harus terdengar seperti percakapan, bukan pembacaan naskah.
