@@ -147,7 +147,87 @@ Gunakan episode-template.md untuk struktur rinci.
 - Penonton boleh mengetahui hubungan Dajja dengan rumor lebih dahulu daripada karakter lain. Jangan membuat karakter lain langsung mengenali atau mengungkap identitasnya sebelum momen cerita yang direncanakan.
 - Bangun pengungkapan secara bertahap; jangan menjelaskan seluruh latar belakang dan kemampuan Dajja sekaligus.
 
-## 6. Register Status Produksi
+
+## 8. EP001 — Naskah Draft 02
+
+**Judul:** Hari Pertama di DWS City  
+**Status:** SCRIPT REVIEW — belum disetujui untuk produksi  
+**Target durasi:** sekitar 55–60 detik  
+**Pemeran:** Leonard (Fighter), Quinn (Rider), Rosa (Shooter), Dajja (Special Hero)  
+**Lokasi utama:** DWS Cafe, DWS City  
+**Kontinuitas:** Keempat karakter adalah pendatang baru di kota dan baru pertama kali bertemu. Tidak ada hubungan pertemanan sebelumnya yang diasumsikan.
+
+### Premis versi revisi
+Pada hari pertama mereka di DWS City, Leonard, Quinn, dan Rosa kebetulan berada di DWS Cafe. Mereka belum saling kenal, tetapi mulai mengobrol setelah menyadari bahwa mereka sama-sama baru tiba di kota. Obrolan ringan beralih ke cerita viral tentang seorang pria misterius yang ditakuti banyak orang. Dajja, pendatang baru lain, datang dan berkenalan dengan mereka. Mereka tidak tahu bahwa orang yang sedang mereka bicarakan adalah Dajja sendiri.
+
+### Naskah dan pembagian klip
+
+#### KLIP 1 — First Look DWS City (0–7 detik)
+**Visual:** Establishing shot vertikal DWS City pada pagi/siang hari. Lalu cut ke eksterior DWS Cafe yang ramai tetapi nyaman.  
+**Audio:** Suasana kota, kendaraan dari kejauhan, ambience cafe lembut. Tanpa narator dan tanpa dialog.  
+**Fungsi:** Memperkenalkan kota dan lokasi utama.
+
+#### KLIP 2 — Sama-sama Pendatang (7–20 detik)
+**Visual:** Di dalam DWS Cafe. Leonard, Quinn, dan Rosa berada di area meja yang sama tetapi belum saling mengenal. Mereka mulai berbicara secara spontan, bukan seperti kelompok teman lama.
+
+**Dialog:**
+- **Quinn:** "Lo juga baru sampai di kota ini?"
+- **Leonard:** "Iya. Baru hari ini. Masih nyari-nyari tempat yang enak."
+- **Rosa:** "Sama. Gue kira cuma gue yang belum kenal siapa-siapa di sini."
+- **Quinn:** "Berarti kita senasib, dong."
+
+**Akting:** Canggung ringan di awal, lalu mulai nyaman. Jangan terlalu akrab atau berlebihan.
+
+#### KLIP 3 — Rumor Kota (20–35 detik)
+**Visual:** Mereka mulai santai. Salah satu dari mereka melihat unggahan berita/rumor di layar ponsel. Jangan tampilkan teks yang harus dibaca penonton; fokus pada reaksi dan percakapan.
+
+**Dialog:**
+- **Rosa:** "Eh, kalian sempat lihat cerita yang lagi viral itu?"
+- **Leonard:** "Yang mana?"
+- **Rosa:** "Katanya ada pria misterius di kota ini. Banyak orang takut sama dia, tapi nggak ada yang tahu siapa orangnya."
+- **Quinn:** "Gue juga sempat lihat. Ceritanya serem banget. Tapi nggak tahu itu beneran atau cuma dibesar-besarin."
+
+**Akting:** Penasaran, bukan ketakutan berlebihan. Mereka membicarakan rumor yang mereka lihat/ dengar, bukan pengalaman pribadi bertemu pria itu.
+
+#### KLIP 4 — Pendatang Baru Keempat (35–48 detik)
+**Visual:** Dajja masuk ke cafe dengan santai, melihat area tempat duduk, lalu mendekat dengan sopan. Ia belum mengenal siapa pun di sana.
+
+**Dialog:**
+- **Dajja:** "Permisi, kursi ini kosong?"
+- **Quinn:** "Kosong. Silakan."
+- **Dajja:** "Makasih. Gue Dajja. Baru sampai di kota ini."
+- **Leonard:** "Leonard. Gue juga baru hari ini."
+- **Rosa:** "Rosa. Kayaknya kita sama-sama pendatang baru, ya."
+
+**Akting:** Hangat, ringan, natural. Dajja tidak masuk dengan aura mengancam dan tidak menyadari bahwa mereka baru saja membicarakan dirinya.
+
+#### KLIP 5 — Ironi yang Belum Mereka Sadari (48–60 detik)
+**Visual:** Dajja duduk bersama mereka. Obrolan berlanjut santai. Quinn menyinggung rumor sekali lagi. Dajja menanggapi ringan. Akhiri dengan petunjuk sinematik untuk penonton saja: match cut dari Dajja yang tersenyum ke siluet pria dalam visual rumor yang sebelumnya terlihat di ponsel. Jangan tampilkan identitas baru atau membuat tiga karakter lain menyadarinya.
+
+**Dialog:**
+- **Quinn:** "Ngomong-ngomong, semoga kita nggak ketemu orang misterius yang tadi."
+- **Dajja** *(tersenyum kecil)*: "Kalau ketemu, ya kenalan aja. Siapa tahu orangnya biasa aja."
+- **Leonard:** "Hahaha. Bisa jadi."
+
+**Ending:** Musik berhenti sesaat. Match cut singkat yang mengisyaratkan Dajja adalah sosok dalam rumor. Cut to black. Tidak ada narator yang menjelaskan twist.
+
+### Catatan penyutradaraan
+- Jangan membuat ketiganya seolah sudah berteman; mereka baru saling kenal di cafe.
+- Jangan membuat Dajja sengaja menyembunyikan identitas atau bertindak misterius.
+- Dajja tidak boleh terdengar mengancam, dingin, sombong, atau sedang memamerkan kekuatan.
+- Leonard, Quinn, dan Rosa belum tahu bahwa Dajja adalah sosok di balik rumor.
+- Jangan gunakan panggilan telepon dari orang yang sudah mengenal Dajja; itu bertentangan dengan gagasan bahwa ia pendatang baru yang belum diperkenalkan ke lingkungan kota.
+- Reveal di akhir adalah petunjuk visual untuk penonton, bukan pengungkapan di depan karakter lain.
+- Belum ada pekerjaan, tempat tinggal, hubungan, atau latar belakang tambahan yang ditetapkan untuk keempat karakter.
+
+### Catatan efisiensi generate
+- Klip 1 cocok untuk Veo 3.1 Lite bila hanya membutuhkan establishing shot tanpa dialog (10 detik, 10 kredit; manfaatkan durasi penuh atau pilih Omni bila ingin durasi lebih pendek).
+- Klip 2–5 lebih cocok diuji dengan Omni 1.2 Flash karena durasi dapat dipilih 3–10 detik dan dialog perlu dipadatkan sesuai timing.
+- Target durasi di atas adalah durasi edit akhir. Durasi output generate dapat berbeda; jangan memaksa dialog panjang masuk ke klip pendek.
+- Finalisasi prompt Google Flow dilakukan setelah naskah dan blocking disetujui pengguna.
+
+
+## 9. Register Status Produksi
 
 Gunakan status:
 - **IDE:** tema atau gagasan awal.
@@ -160,7 +240,7 @@ Gunakan status:
 
 | Episode | Judul | Status |
 |---|---|---|
-| EP001 | Hari Pertama di DWS City | OUTLINE — pemeran terkunci; seluruhnya pendatang baru dan baru pertama bertemu |
+| EP001 | Hari Pertama di DWS City | SCRIPT REVIEW — Draft 02, pemeran terkunci |
 | EP002 | Tetangga Paling Berisik | IDE |
 | EP003 | Siapa yang Bayar Tagihan? | IDE |
 | EP004 | Grup WhatsApp Aliansi | IDE |
