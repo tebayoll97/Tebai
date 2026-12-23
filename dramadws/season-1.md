@@ -165,6 +165,16 @@ Gunakan episode-template.md untuk struktur rinci.
 - Setiap prompt harus menyebut mood adegan dengan jelas. Mood adalah suasana klip, bukan selalu emosi semua karakter.
 - Tidak perlu teks layar, subtitle, atau tulisan yang harus dibaca.
 
+
+### Arahan karakter dan audio wajib untuk EP001
+Arahan ini harus diulang di setiap prompt klip saat karakter terkait tampil; jangan berharap generator mengingat karakterisasi dari klip sebelumnya.
+- **Dajja:** ekstrovert, playful, enjoyable, humble, mudah bergaul. Energinya hidup dan ekspresif; sisi kalemnya ada tetapi hampir tertutupi sifat playful. Gaya bicara luwes, jelas, natural, cukup bertenaga dan ekspresif—bukan pelan, lembek, lesu, atau berbisik. Ia boleh bercanda dan spontan, tetapi tidak pamer atau mencari pengakuan.
+- **Leonard:** dalam EP001 tampil percaya diri dan meremehkan Dajja saat perkenalan; delivery merendahkan terasa dari intonasi, tatapan, dan gestur, bukan ancaman fisik.
+- **Rosa:** dalam adegan perkenalan mendukung Leonard secara jelas; delivery setuju dan sedikit menyudutkan Dajja.
+- **Quinn:** santai dan netral; menjaga suasana tanpa ikut menyerang atau membela Leonard secara berlebihan.
+- **Setiap dialog:** wajib diberi arahan emosi/intensi, intonasi, tempo, volume, energi, dan kata yang perlu ditekankan. Teks dialog tidak boleh berubah.
+- **Audio:** setiap klip wajib menyebut BGM/backsound, ambience lokasi, dan SFX yang diperlukan. Musik dan efek memperkuat mood, tidak menutupi dialog, dan konsisten antar-klip yang tersambung.
+
 ### Naskah dan timing per klip
 
 #### KLIP 1 — Establishing DWS City
@@ -172,6 +182,7 @@ Gunakan episode-template.md untuk struktur rinci.
 **Mood:** hidup, segar, menyambut.  
 **Visual:** Establishing shot vertikal DWS City pada siang hari. Kamera bergerak singkat menuju eksterior DWS Cafe.  
 **Audio:** Ambience kota dan cafe, musik pembuka ringan. Tanpa narator dan dialog.  
+**Audio:** BGM pembuka pop-cinematic ringan dan optimistis, naik perlahan saat kamera mendekati cafe lalu turun menjelang cut. Ambience lalu lintas kota dan suara cafe dari kejauhan. SFX whoosh halus saat kamera bergerak, tanpa narator/dialog.
 **Akhir klip:** Eksterior DWS Cafe terlihat jelas.
 
 #### KLIP 2 — Obrolan yang Sudah Akrab
@@ -184,6 +195,7 @@ Gunakan episode-template.md untuk struktur rinci.
 - 3.1–5.2 dtk — **Leonard:** "Kenapa? Banyak cerita aneh?"
 - 5.3–7.5 dtk — **Rosa:** "Nah, soal itu..."
 
+**Audio:** BGM cafe ringan dan groovy dengan volume rendah. Ambience percakapan pengunjung dan denting cangkir samar. SFX kecil saat Rosa bersiap membuka topik.
 **Akhir klip:** Rosa tampak siap melanjutkan cerita.
 
 #### KLIP 3 — Rumor Mulai Dibahas
@@ -196,6 +208,7 @@ Gunakan episode-template.md untuk struktur rinci.
 - 2.8–5.7 dtk — **Leonard:** "Yang katanya bikin banyak orang segan?"
 - 5.8–8.5 dtk — **Rosa:** "Iya. Tapi nggak ada yang tahu siapa dia."
 
+**Audio:** BGM playful diturunkan sedikit dan diberi sentuhan misteri yang sangat halus ketika rumor disebut. Ambience cafe tetap terdengar. SFX notifikasi ponsel singkat dan lembut, tanpa suara/tulisan pesan yang terbaca.
 **Akhir klip:** Leonard dan Quinn masih memikirkan rumor itu.
 
 #### KLIP 4 — Mereka Belum Tahu Siapa Dia
@@ -208,6 +221,7 @@ Gunakan episode-template.md untuk struktur rinci.
 - 3.3–6.7 dtk — **Leonard:** "Bisa jadi. Belum ada yang tahu orangnya."
 - 6.8–7.8 dtk — Jeda reaksi; Rosa mengangguk.
 
+**Audio:** BGM kembali santai dengan groove ringan. Ambience cafe stabil. Beri jeda musik singkat setelah kalimat Leonard agar reaksi Rosa terbaca; jangan gunakan sting horor.
 **Akhir klip:** Mereka kembali santai. Jangan bangun ketakutan berlebihan.
 
 #### KLIP 5 — Dajja Tiba
@@ -220,6 +234,7 @@ Gunakan episode-template.md untuk struktur rinci.
 - 3.3–5.0 dtk — **Quinn:** "Kosong. Mau gabung?"
 - 5.1–7.5 dtk — Dajja tersenyum ramah dan mulai menarik kursi.
 
+**Audio:** BGM hangat dan welcoming. Ambience cafe tetap konsisten. SFX langkah kaki ringan dan kursi bergeser pelan saat Dajja mendekat.
 **Akhir klip:** Dajja berada di samping kursi, siap duduk. Gerakan duduk dilanjutkan di Klip 6.
 
 #### KLIP 6 — Sambutan yang Tidak Ramah
@@ -229,11 +244,12 @@ Gunakan episode-template.md untuk struktur rinci.
 
 **Dialog dan timing:**
 - 0.5–2.3 dtk — **Dajja:** "Gue Dajja. Baru pindah ke sini."
-- 2.4–4.8 dtk — **Leonard** (nada meremehkan, senyum tipis): "Oh, anak baru. Jangan sok cepat akrab di sini."
-- 4.9–6.8 dtk — **Rosa** (mendukung Leonard): "Bener. Belum tahu aja gimana kota ini."
-- 6.9–8.4 dtk — **Quinn** (netral, menengahi ringan): "Udah, santai. Baru juga kenalan."
+- 2.4–4.8 dtk — **Leonard** (nada meremehkan, senyum tipis): "Oh, anak baru. Jangan sok cepat akrab di sini." — *meremehkan dan sedikit sinis; intonasi turun tajam pada "anak baru", penekanan pada "jangan sok", tempo lambat-terukur, volume normal tetapi menusuk, bukan berteriak.*
+- 4.9–6.8 dtk — **Rosa** (mendukung Leonard): "Bener. Belum tahu aja gimana kota ini." — *setuju dan ikut menyudutkan Dajja; intonasi tegas dengan sedikit nada meremehkan, tempo sedang, volume normal.*
+- 6.9–8.4 dtk — **Quinn** (netral, menengahi ringan): "Udah, santai. Baru juga kenalan." — *netral dan menenangkan tanpa memarahi siapa pun; tempo santai, intonasi turun lembut di akhir, volume normal.*
 - 8.5–10.0 dtk — Dajja tersenyum kecil, tetap tenang.
 
+**Audio:** BGM cafe tetap ringan tetapi sedikit diturunkan saat Leonard meremehkan Dajja agar dialog menonjol. SFX kursi/cangkir sangat halus; jangan memakai efek ancaman atau impact dramatis. Ambience cafe tetap sama.
 **Catatan akting:**
 - Leonard merendahkan Dajja secara sosial melalui tatapan, intonasi, dan komentar singkat. Jangan membuatnya melakukan kekerasan atau ancaman.
 - Rosa jelas mendukung sikap Leonard, bukan sekadar tertawa.
@@ -248,10 +264,11 @@ Gunakan episode-template.md untuk struktur rinci.
 **Dialog dan timing:**
 - 0.5–2.3 dtk — **Dajja:** "Tenang, gue gampang beradaptasi."
 - 2.4–5.5 dtk — **Quinn:** "Ngomong-ngomong, soal pria misterius tadi..."
-- 5.6–7.5 dtk — **Dajja** (tersenyum ringan): "Semoga orangnya asik, ya."
+- 5.6–7.5 dtk — **Dajja** (tersenyum ringan): "Semoga orangnya asik, ya." — *bercanda polos dan playful, sedikit antusias; intonasi naik ringan pada "asik", tempo luwes, volume normal, tidak terdengar misterius.*
 - 7.6–8.5 dtk — **Rosa:** "Hahaha. Bisa aja lo."
 - 8.6–10.0 dtk — Close-up senyum alami Dajja, lalu match cut singkat ke siluet pria dalam rumor yang bentuk tubuh dan komposisinya selaras dengan Dajja. Cut to black.
 
+**Audio:** BGM playful selama dialog, lalu berubah menjadi mystery sting/cinematic low hit singkat dan halus saat match cut siluet. Ambience cafe diturunkan saat transisi; SFX whoosh sangat singkat, tanpa dialog misterius tambahan.
 **Ending:** Penonton mendapat petunjuk bahwa Dajja adalah pria dalam rumor. Leonard, Quinn, dan Rosa tidak menyadarinya. Jangan membuat Dajja berakting misterius atau mengubah ekspresi ramahnya menjadi mengancam.
 
 ### Rekap durasi dan biaya Omni
