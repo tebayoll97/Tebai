@@ -41,10 +41,17 @@ Lakukan tes perbandingan pada adegan yang sama sebelum mengubah standar model. N
 
 Berdasarkan opsi yang pengguna lihat di Google Flow:
 
-| Model | Pilihan/durasi output | Biaya kredit |
-|---|---|---|
-| Omni 1.2 Flash | Pengguna dapat memilih generate video 3–10 detik | Biaya per pilihan belum dicatat; periksa angka aktual di Flow sebelum generate |
-| Veo 3.1 Lite | Otomatis menghasilkan video 10 detik | 10 kredit per generate |
+| Model | Durasi output | Biaya kredit |
+|---|---:|---:|
+| Omni 1.2 Flash | 5 detik | 15 kredit |
+| Omni 1.2 Flash | 6 detik | 18 kredit |
+| Omni 1.2 Flash | 7 detik | 21 kredit |
+| Omni 1.2 Flash | 8 detik | 24 kredit |
+| Omni 1.2 Flash | 9 detik | 27 kredit |
+| Omni 1.2 Flash | 10 detik | 30 kredit |
+| Veo 3.1 Lite | Otomatis 10 detik | 10 kredit per generate |
+
+Catatan: pengguna menyatakan Omni 1.2 Flash menyediakan pilihan durasi 3–10 detik. Biaya yang sudah dikonfirmasi dan dicatat di tabel ini adalah durasi 5–10 detik; untuk durasi 3–4 detik, periksa angka yang tampil di Flow sebelum generate.
 
 ### Aturan perencanaan kredit
 - Catat durasi klip yang benar-benar dibutuhkan sebelum memilih model.
@@ -101,6 +108,39 @@ Untuk adegan lanjutan:
 - Pertahankan properti yang sudah ada.
 - Jangan memindahkan meja, kursi, pintu, atau benda penting tanpa alasan.
 - Pastikan posisi karakter masuk akal terhadap akhir klip sebelumnya.
+
+
+
+## 5A. Referensi Latar Tempat dan Kunci Kontinuitas Visual
+
+Karena latar tempat dapat berubah antar-generate, setiap lokasi penting harus memiliki gambar referensi latar tersendiri.
+
+### Aturan referensi latar
+1. Siapkan gambar referensi khusus untuk setiap lokasi yang berulang, misalnya DWS Cafe, DWS Office, Apartemen DWS, dan DWS Mall.
+2. Sertakan gambar referensi lokasi tersebut pada setiap prompt yang mengambil tempat di lokasi yang sama, jika fitur referensi gambar tersedia.
+3. Gunakan gambar yang sama untuk seluruh klip dalam satu rangkaian adegan agar tata ruang tidak berubah.
+4. Gambar referensi lokasi mengunci desain lingkungan, bukan identitas karakter. Tetap sertakan Ref Char DWS untuk setiap karakter yang tampil.
+5. Jika sudut kamera berubah, pertahankan tata ruang yang masuk akal berdasarkan gambar referensi. Jangan menciptakan layout, furnitur, jendela, pintu, dekorasi, atau palet warna baru.
+6. Bila gambar referensi hanya menunjukkan satu sudut, jangan meminta kamera berpindah ke sisi ruangan yang tidak terlihat secara ekstrem. Gunakan framing yang masih sesuai dengan informasi visual yang tersedia.
+
+### Instruksi pengunci latar yang wajib dimasukkan ke prompt
+"Use the provided location reference image as the exact visual reference for this environment. Preserve the same room layout, architecture, furniture placement, wall colors, windows, doors, lighting direction, materials, decorations, and overall color palette. Do not redesign, replace, relocate, add, or remove major background elements. Keep the environment visually consistent with the reference image and with the previous clips. Only change the camera framing or character positions when explicitly instructed; the location itself must not change."
+
+## 5B. Suasana dan Emosi Adegan
+
+Setiap prompt wajib menyebutkan suasana utama (mood) adegan secara eksplisit. Jangan hanya menyebut "cinematic".
+
+Contoh mood yang dapat dipilih sesuai kebutuhan cerita:
+- **Santai / casual:** percakapan ringan, akrab, tempo alami, gestur tidak berlebihan.
+- **Lucu / playful:** ekspresi dan timing komedi ringan, jangan berubah menjadi slapstick kecuali diminta.
+- **Canggung / awkward:** jeda kecil, tatapan ragu, bahasa tubuh sedikit kaku.
+- **Mencengangkan / shocking:** perubahan suasana yang terasa mendadak, reaksi kuat tetapi tetap realistis.
+- **Misterius / suspenseful:** rasa ingin tahu dan ketegangan halus; jangan otomatis membuat karakter bersikap menyeramkan.
+- **Mengharukan / emotional:** ekspresi lembut, tempo lebih pelan, reaksi tulus.
+- **Tegang / tense:** gestur tertahan, fokus pada konflik, dialog tegas tanpa berteriak berlebihan.
+- **Hangat / welcoming:** senyum natural, bahasa tubuh terbuka, suasana ramah.
+
+Tentukan mood dominan untuk setiap klip dan, bila perlu, perubahan mood selama klip. Mood harus sesuai dengan karakter dan cerita. Untuk Dajja, jangan membuat mood misterius pada akting pribadinya jika yang dimaksud hanya misteri bagi penonton.
 
 ## 6. Format Prompt Wajib
 
