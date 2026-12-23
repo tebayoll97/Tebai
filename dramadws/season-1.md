@@ -26,12 +26,12 @@ Daftar berikut berasal dari tema awal yang sudah direncanakan. Judul dan tema da
 
 ### EP001 — Hari Pertama di DWS City
 - **Tema:** Perkenalan dunia dan kehidupan modern DWS City.
-- **Premis sementara:** Karakter mulai menjalani kehidupan di kota modern dan penonton melihat gambaran dunia baru mereka.
-- **Lokasi potensial:** Area kota, Apartemen DWS, atau DWS Lounge.
-- **Karakter:** Belum ditentukan.
-- **Konflik:** Belum ditentukan.
-- **Ending:** Belum ditentukan.
-- **Status:** Ide awal.
+- **Premis sementara:** Beberapa karakter dari fraksi berbeda menjalani hari biasa di DWS City. Interaksi ringan mereka memperkenalkan suasana kota dan kehidupan modernnya. Menjelang akhir, kemunculan Dajja mengubah suasana dan menjadi misteri pembuka serial.
+- **Karakter:** Beberapa karakter pilihan dari Fighter, Rider, dan Shooter; susunan final belum ditentukan. Dajja muncul pada adegan penutup sebagai Special Hero.
+- **Lokasi potensial:** Area kota dan satu lokasi utama seperti DWS Cafe atau Apartemen DWS.
+- **Konflik:** Konflik ringan sehari-hari untuk memperkenalkan karakter; detail belum ditentukan.
+- **Ending:** Dajja muncul secara dramatis dan misterius. Tidak perlu menjelaskan identitas atau tujuannya melalui dialog panjang. Akhiri dengan reaksi karakter atau visual reveal yang kuat.
+- **Status:** Arah pembuka disetujui pengguna; naskah dan pemeran masih perlu dikembangkan.
 
 ### EP002 — Tetangga Paling Berisik
 - **Tema:** Kehidupan bertetangga.
@@ -141,6 +141,7 @@ Gunakan episode-template.md untuk struktur rinci.
 - Karakter diperkenalkan bertahap agar setiap tokoh mendapat ruang.
 - Hindari mengulang jenis konflik dan punchline yang sama terus-menerus.
 - Catat perubahan penting pada personality bible dan world building.
+- Kemunculan Dajja di akhir EP001 menjadi pengait cerita menuju episode berikutnya; peran dan latar belakangnya dikembangkan bertahap, bukan dijelaskan sekaligus.
 
 ## 6. Register Status Produksi
 
@@ -155,7 +156,7 @@ Gunakan status:
 
 | Episode | Judul | Status |
 |---|---|---|
-| EP001 | Hari Pertama di DWS City | IDE |
+| EP001 | Hari Pertama di DWS City | OUTLINE — arah pembuka disetujui |
 | EP002 | Tetangga Paling Berisik | IDE |
 | EP003 | Siapa yang Bayar Tagihan? | IDE |
 | EP004 | Grup WhatsApp Aliansi | IDE |
