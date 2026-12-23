@@ -90,6 +90,15 @@ Untuk setiap karakter yang muncul:
 
 Jika Flow menyediakan fitur referensi gambar atau elemen karakter, gunakan referensi yang sama untuk seluruh klip terkait. Jangan mengandalkan nama karakter saja untuk menjaga identitas.
 
+
+## 4A. Penggunaan Ref Char DWS di Google Flow
+
+Jika pengguna akan mengunggah gambar Ref Char DWS langsung ke Google Flow, prompt tidak perlu mendeskripsikan ulang penampilan fisik karakter. Jangan menebak atau mengarang warna rambut, wajah, pakaian, aksesori, atau ciri visual karakter.
+
+Cukup cantumkan nama karakter dan instruksi agar Google Flow mengikuti gambar referensi karakter yang diunggah secara tepat. Pertahankan identitas visual sesuai referensi tersebut.
+
+Namun, prompt tetap wajib menjelaskan hal-hal yang tidak dijamin oleh gambar: kepribadian, ekspresi, bahasa tubuh, blocking, gaya bicara, energi suara, dan intonasi setiap dialog.
+
 ## 5. Kunci Lokasi dan Properti
 
 Setiap lokasi yang berulang harus mempunyai deskripsi dasar yang konsisten.
