@@ -22,12 +22,12 @@ Season pertama memperkenalkan kehidupan modern para karakter DWS di DWS City. Pe
 
 ### EP001 — Hari Pertama di DWS City
 - **Tema:** Perkenalan dunia modern DWS City dan rumor tentang Dajja.
-- **Premis:** Beberapa karakter dari fraksi berbeda menjalani hari biasa di DWS City. Dalam obrolan santai, mereka membahas rumor luas tentang seorang pria yang terkenal menakutkan. Semua orang tahu cerita tentangnya, tetapi tidak ada yang mengenali atau mengetahui identitas aslinya. Dajja kemudian hadir dalam situasi biasa dan diremehkan oleh orang-orang yang belum mengenalnya. Penonton perlahan diberi petunjuk bahwa pria dalam rumor itu sebenarnya Dajja.
+- **Premis:** Leonard, Quinn, Rosa, dan Dajja sama-sama pendatang baru di DWS City dan belum saling mengenal. Mereka bertemu secara kebetulan di DWS Cafe. Dalam obrolan awal, Leonard, Quinn, dan Rosa membahas rumor luas tentang seorang pria yang terkenal menakutkan. Semua orang tahu cerita tentangnya, tetapi tidak ada yang mengenali atau mengetahui identitas aslinya. Dajja ikut berkenalan dan bergabung dalam suasana santai tanpa mereka sadari bahwa pria dalam rumor itu sebenarnya dirinya. Penonton perlahan diberi petunjuk tentang identitas Dajja.
 - **Karakter terkunci:** Leonard (Fighter), Quinn (Rider), Rosa (Shooter), dan Dajja (Special Hero).
-- **Fungsi pemeran:** Leonard, Quinn, dan Rosa menjadi kelompok karakter yang memperkenalkan kehidupan DWS City serta membicarakan rumor. Dajja hadir dalam situasi sehari-hari dan menjadi pusat kejutan bagi penonton. Detail kepribadian dan hubungan antar karakter selain karakterisasi Dajja yang sudah disetujui belum ditetapkan.
-- **Lokasi potensial:** DWS Cafe, area kota, atau lokasi publik lain yang cocok untuk obrolan rumor.
-- **Konflik:** Kontras antara reputasi menakutkan pria dalam rumor dan sikap santai Dajja yang tidak sesuai dugaan orang-orang.
-- **Ending:** Reveal dramatis kepada penonton bahwa Dajja adalah sosok di balik rumor. Karakter lain belum menyadarinya. Akhiri dengan cliffhanger.
+- **Fungsi pemeran:** Keempat karakter adalah pendatang baru di DWS City dan baru pertama kali bertemu satu sama lain dalam episode ini. Leonard, Quinn, dan Rosa memulai obrolan tentang rumor; Dajja kemudian berkenalan dengan mereka. Belum ada persahabatan atau hubungan sebelumnya yang diasumsikan. Detail kepribadian dan hubungan antar karakter selain karakterisasi Dajja yang sudah disetujui belum ditetapkan.
+- **Lokasi utama:** DWS Cafe. Kota diperkenalkan melalui establishing shot sebelum pertemuan mereka.
+- **Konflik:** Kontras antara reputasi menakutkan pria dalam rumor dan sikap santai Dajja yang baru saja mereka temui sebagai sesama pendatang.
+- **Ending:** Beri penonton petunjuk visual atau audio yang menghubungkan Dajja dengan sosok dalam rumor. Leonard, Quinn, dan Rosa belum menyadarinya. Akhiri dengan cliffhanger.
 - **Status:** Pemeran EP001 terkunci; arah cerita dan karakterisasi inti Dajja disetujui. Sinopsis rinci, dialog, pembagian scene, dan prompt produksi belum final.
 
 ### EP002 — Tetangga Paling Berisik
@@ -138,6 +138,7 @@ Gunakan episode-template.md untuk struktur rinci.
 - Karakter diperkenalkan bertahap agar setiap tokoh mendapat ruang.
 - Hindari mengulang jenis konflik dan punchline yang sama terus-menerus.
 - Catat perubahan penting pada personality bible dan world building.
+- Untuk EP001, Leonard, Quinn, Rosa, dan Dajja sama-sama pendatang baru di DWS City dan baru pertama kali bertemu; jangan menulis mereka seolah sudah berteman atau saling mengenal.
 - Rumor tentang pria misterius merupakan pengetahuan umum di DWS City. Banyak orang tahu ceritanya, tetapi tidak mengenali identitas pria itu.
 - Dajja adalah pria di balik rumor tersebut. Orang-orang dapat meremehkan atau memandang rendah Dajja karena tidak menyangka dialah sosok yang mereka bicarakan.
 - Dajja bersifat enjoyable, humble, santai, dan mudah bergaul. Ia tidak berusaha menakut-nakuti orang atau menunjukkan siapa dirinya.
@@ -159,7 +160,7 @@ Gunakan status:
 
 | Episode | Judul | Status |
 |---|---|---|
-| EP001 | Hari Pertama di DWS City | OUTLINE — pemeran terkunci: Leonard, Quinn, Rosa, Dajja |
+| EP001 | Hari Pertama di DWS City | OUTLINE — pemeran terkunci; seluruhnya pendatang baru dan baru pertama bertemu |
 | EP002 | Tetangga Paling Berisik | IDE |
 | EP003 | Siapa yang Bayar Tagihan? | IDE |
 | EP004 | Grup WhatsApp Aliansi | IDE |
