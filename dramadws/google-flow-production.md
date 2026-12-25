@@ -400,3 +400,29 @@ Status hasil:
 ## 12. Prinsip Utama
 
 Prompt yang baik bukan prompt yang paling panjang, tetapi prompt yang paling jelas dan tidak saling bertentangan. Utamakan satu aksi utama, dialog yang terukur, identitas karakter yang terkunci, dan sambungan klip yang direncanakan.
+
+
+## 5F. Gaya Visual Real-Life Kolonial Hindia Belanda
+
+**Status:** Gaya visual yang diminta pengguna; dapat diterapkan pada adegan/karakter tertentu, bukan otomatis menjadi latar seluruh DRAMA DWS.
+
+### Konsep
+Gaya ini mengubah tampilan karakter game menjadi manusia nyata dalam suasana pedesaan Jawa pada masa kolonial Hindia Belanda. Hasil harus terasa seperti cuplikan film live-action sejarah: realistis, natural, sinematik, dan tidak seperti ilustrasi game.
+
+### Aturan karakter
+1. Gunakan gambar Ref Char karakter sebagai acuan utama identitas, pose dasar, dan kostum.
+2. Jika pengguna meminta adaptasi wajah Jawa era kolonial, ubah wajah bergaya game menjadi wajah manusia Jawa yang realistis dan sesuai konteks periode tersebut. Jangan mengubahnya menjadi wajah karakter lain yang tidak berkaitan.
+3. Pertahankan pakaian utama karakter sesuai Ref Char, kecuali pengguna secara eksplisit meminta perubahan. Untuk Lucas, baju kuning tanpa lengan, sabuk, celana, sarung tangan, dan perlengkapan yang terlihat pada referensi tetap dipertahankan.
+4. Jangan otomatis menambahkan atribut kolonial seperti topi, seragam Belanda, senjata, atau aksesori baru jika tidak diminta.
+5. Nuansa zaman kolonial dibangun terutama melalui wajah/penampilan manusia, lingkungan pedesaan Jawa, pepohonan, material bangunan, peralatan, kendaraan, dan detail latar yang sesuai periode—bukan dengan mengganti kostum karakter yang sudah dikunci.
+6. Perlakukan ini sebagai gaya visual fiksi yang terinspirasi suasana pedesaan Jawa era kolonial, bukan klaim rekonstruksi sejarah yang sepenuhnya akurat.
+
+### Aturan kamera dan realisme
+- Gunakan live-action photorealism, bukan gaya 3D game, anime, kartun, atau render karakter game.
+- Wide atau medium-wide shot dapat dipilih untuk memperlihatkan karakter dan lingkungan sekaligus; jangan selalu memakai close-up.
+- Gerak tubuh, berat badan, interaksi dengan benda, pencahayaan, bayangan, dan lingkungan harus tampak fisik dan natural.
+- Kamera boleh handheld halus atau tripod sinematik sesuai adegan; hindari gerakan kamera game, HUD, health bar, level, menu, atau UI.
+- Dialog, bila ada, memakai bahasa dan delivery sesuai karakter serta konteks cerita.
+
+### Keselamatan aksi berisiko
+Untuk adegan memanjat pohon atau menggunakan gergaji mesin, gambarkan sebagai aksi film yang dikendalikan dan dilakukan secara profesional. Gunakan perlengkapan keselamatan yang masuk akal, termasuk sistem pengaman kerja di ketinggian. Jangan memberi instruksi teknis langkah demi langkah tentang pengoperasian gergaji mesin atau cara melakukan pekerjaan berbahaya di pohon. Hindari framing yang mendorong peniruan aksi tanpa pelatihan.
